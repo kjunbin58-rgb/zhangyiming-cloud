@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 309 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 319 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [新加坡注册地址变更14天内报备：新公司法文本把罚则上限抬到5,000新元](https://zhangyiming.cloud/news/singapore-registered-office-change-14days-2026.html)
+- [巴厘岛18个KBLI对PT PMA关闸：2026年5月第三周起OSS已挡回新许可](https://zhangyiming.cloud/news/indonesia-bali-18-kbli-pma-closed.html)
+- [泰国浸水加热器要补一张TISI证：征求意见到12月19日，公报后90天生效](https://zhangyiming.cloud/news/thailand-tisi-immersion-heater-draft-2026.html)
+- [马来西亚电器COA续期要提前14天：晚一天只能重申请，到港还要SIRIM批次检验](https://zhangyiming.cloud/news/malaysia-st-coa-renewal-14days-consignment.html)
+- [菲律宾医疗器械CPR过期还能清关：120天内递交续期并缴费，收到FDA决定即止](https://zhangyiming.cloud/news/philippines-fda-cpr-renewal-120-days-2026.html)
+- [越南外资出资账户改名了：第38/2026号通知8月18日生效，90天出资期限没变](https://zhangyiming.cloud/news/vietnam-foreign-investment-capital-account-38-2026.html)
+- [马来西亚Sdn Bhd换办公室：14天内报SSM，记录存放地另算，罚则5万令吉](https://zhangyiming.cloud/news/malaysia-registered-office-change-14days-46.html)
+- [菲律宾SEC核名可用不等于注册通过：网上预留4个日历日内要到窗口确认](https://zhangyiming.cloud/news/philippines-sec-name-reservation-4days.html)
+- [越南CR标志证书上限5年：第14/2026号通告5月25日生效，电子标签也能用](https://zhangyiming.cloud/news/vietnam-cr-mark-circular-14-2026.html)
+- [印尼医疗器械批发代码换成46791：OSS新申请6月16日起用新码，旧NIB不必立刻重办](https://zhangyiming.cloud/news/indonesia-medical-device-kbli-46791-switch.html)
 - [菲律宾10月外汇储备跌至973.5亿美元：进口付汇企业要看的三个数](https://zhangyiming.cloud/news/philippines-gir-october-97b.html)
 - [越南前10月注册外资548.5亿美元，实际到位率却降到44%](https://zhangyiming.cloud/news/vietnam-fdi-disbursement-ratio-44pct.html)
 - [越南外资项目延期卡在24个月：96号令把迟延交地排除在进度外](https://zhangyiming.cloud/news/vietnam-decree96-project-timeline-24months.html)
@@ -390,4 +400,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-11-28
+最后更新：2026-11-29
