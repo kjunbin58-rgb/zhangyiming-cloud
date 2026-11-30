@@ -76,8 +76,28 @@
 
 ## 资讯文章
 
-- 共 319 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 339 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [新加坡外国人买房额外印花税60%：唯一的口子留给五国条约国籍，且只能买有地住宅](https://zhangyiming.cloud/news/singapore-absd-60-fta-condo-relief-2026.html)
+- [越南放宽外国人买房：单栋公寓30%上限、每个坊250套，产权50年可续一次](https://zhangyiming.cloud/news/vietnam-foreign-home-ownership-250-units.html)
+- [泰国公寓外籍49%配额被查：土地厅点名1397家公司、2360块地，12月前要查完](https://zhangyiming.cloud/news/thailand-condo-foreign-quota-49-audit-2026.html)
+- [菲律宾三大机构批了1.4万亿比索投资：批文增39%，到账得另算](https://zhangyiming.cloud/news/philippines-approved-investments-1p4trillion.html)
+- [印尼前三季外资777.8万亿盾：四成流进基础金属，服务业增速更值得看](https://zhangyiming.cloud/news/indonesia-pma-fdi-jan-sep-2026-share.html)
+- [马来西亚前三季批了3504亿令吉投资：中资仍是前三大来源，落地才是难点](https://zhangyiming.cloud/news/malaysia-chinese-investment-approvals-q3-2026.html)
+- [越南设个办事处还是开公司：外资代表处不能签合同，分公司又不能随便设](https://zhangyiming.cloud/news/vietnam-foreign-investor-household-vs-company.html)
+- [印尼公司章程改了要办公证：公证人出AKTA，再报AHU，30天内不改就悬着](https://zhangyiming.cloud/news/indonesia-pt-pma-deed-amendment-notary.html)
+- [泰国有限公司股东会开不成：法定人数不够、通知不足，决议就是无效的](https://zhangyiming.cloud/news/thailand-company-shareholder-meeting-quorum.html)
+- [菲律宾公司注册完30天内要办BIR 1901：晚了罚款，还开不出发票](https://zhangyiming.cloud/news/philippines-bir-1901-registration-30days.html)
+- [泰国公司年报别拖：财务报表与股东名册逾期，董事个人要担责](https://zhangyiming.cloud/news/thailand-dbd-annual-financial-statement-filing-2026.html)
+- [越南63/2026/QH16号决议：停业未注销的税号，可免营业执照费与滞纳金](https://zhangyiming.cloud/news/vietnam-tax-code-cleanup-resolution-63-2026.html)
+- [马来西亚外资公司实缴资本门槛：全外资50万令吉，批发零售要100万](https://zhangyiming.cloud/news/malaysia-foreign-owned-paidup-capital-ep-2026.html)
+- [新加坡YA2026企业所得税今天截止：Form C-S、C-S Lite 该交还要交](https://zhangyiming.cloud/news/singapore-ya2026-form-cs-deadline-nov30.html)
+- [马来西亚拟修法：境外电商平台2027年起也要给卖家开自开发票](https://zhangyiming.cloud/news/malaysia-platform-self-billed-einvoice-2027-overseas.html)
+- [菲律宾推15%跨国企业最低税负：1001个集团、4037家本地实体受影响](https://zhangyiming.cloud/news/philippines-mnep-minimum-tax-15pct-bill.html)
+- [越南前10个月注册外资548.5亿美元，同比涨74%，但门槛同时提高了](https://zhangyiming.cloud/news/vietnam-fdi-10m-2026-548b-plus74pct.html)
+- [菲律宾BIR发票改版：CWT要单独列一行，CAS系统2026年12月31日前必须改完](https://zhangyiming.cloud/news/philippines-bir-rrm-112-2026-cwt-invoice.html)
+- [泰国商业发展厅落地八项反代持措施：6.2万家企业被移交核查](https://zhangyiming.cloud/news/thailand-dbd-eight-nominee-measures-nov21.html)
+- [越南投资法第四次修订：优惠跟承诺挂钩，做不到要退回已享受的优惠](https://zhangyiming.cloud/news/vietnam-investment-law-24-2026-incentive-clawback.html)
 - [新加坡注册地址变更14天内报备：新公司法文本把罚则上限抬到5,000新元](https://zhangyiming.cloud/news/singapore-registered-office-change-14days-2026.html)
 - [巴厘岛18个KBLI对PT PMA关闸：2026年5月第三周起OSS已挡回新许可](https://zhangyiming.cloud/news/indonesia-bali-18-kbli-pma-closed.html)
 - [泰国浸水加热器要补一张TISI证：征求意见到12月19日，公报后90天生效](https://zhangyiming.cloud/news/thailand-tisi-immersion-heater-draft-2026.html)
@@ -400,4 +420,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-11-29
+最后更新：2026-11-30
