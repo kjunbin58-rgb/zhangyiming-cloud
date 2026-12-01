@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 339 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 349 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [新加坡Pte Ltd核名与注册：S$15加S$300的官费怎么花](https://zhangyiming.cloud/news/singapore-pte-name-reservation-acra-2026.html)
+- [FORM E原产地证怎么填：RVC不足40%先算累积，再填第8栏](https://zhangyiming.cloud/news/china-asean-form-e-rvc40-filling.html)
+- [泰国TISI强制认证怎么走：进口商申请、验厂抽样和二维码一个都不能少](https://zhangyiming.cloud/news/thailand-tisi-compulsory-certification-steps.html)
+- [印尼SNI认证怎么办：从SIINas提交到SPPT-SNI发证的七步](https://zhangyiming.cloud/news/indonesia-sni-sppt-application-siinas.html)
+- [越南外资资本账户新规：IRC没下来也能开户，但只能做这几类收付](https://zhangyiming.cloud/news/vietnam-dica-38-2026-circular-account.html)
+- [华新建材5.03亿美元收购菲律宾水泥厂：分期交割里的架构选择](https://zhangyiming.cloud/news/philippines-hpi-acquisition-staged-closing.html)
+- [前10个月中国—东盟贸易7.68万亿元：中间品占三分之二，设厂逻辑变了](https://zhangyiming.cloud/news/china-asean-trade-10m-7p68-trillion.html)
+- [泰国查电子废料厂：3.2万家法人被摸底，3924家外资参股企业分送55个府](https://zhangyiming.cloud/news/thailand-dbd-e-waste-32207-nov25.html)
+- [越南12月1日起合同报价不能随意用外币：外资公司先改这三份文件](https://zhangyiming.cloud/news/vietnam-fx-contract-pricing-dec1-2026.html)
+- [中国—东盟自贸区3.0版今天生效：做认证和设公司的客户先改这三件事](https://zhangyiming.cloud/news/china-asean-fta-3-effective-dec1-2026.html)
 - [新加坡外国人买房额外印花税60%：唯一的口子留给五国条约国籍，且只能买有地住宅](https://zhangyiming.cloud/news/singapore-absd-60-fta-condo-relief-2026.html)
 - [越南放宽外国人买房：单栋公寓30%上限、每个坊250套，产权50年可续一次](https://zhangyiming.cloud/news/vietnam-foreign-home-ownership-250-units.html)
 - [泰国公寓外籍49%配额被查：土地厅点名1397家公司、2360块地，12月前要查完](https://zhangyiming.cloud/news/thailand-condo-foreign-quota-49-audit-2026.html)
@@ -420,4 +430,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-11-30
+最后更新：2026-12-01
