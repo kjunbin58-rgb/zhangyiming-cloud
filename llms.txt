@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 349 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 359 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [印尼外籍员工许可改走OSS入口：三部门系统打通，材料一致性成了新门槛](https://zhangyiming.cloud/news/indonesia-oss-foreign-worker-integration-2026.html)
+- [越南12月5日换工作许可新规：豁免类别增至18类，内部调动同时收紧](https://zhangyiming.cloud/news/vietnam-decree393-work-permit-exempt-dec5.html)
+- [12月1日起境外投资换表：23份配套文本落地，东南亚设公司先过ODI这关](https://zhangyiming.cloud/news/china-odi-49-order-format-dec1.html)
+- [东南亚前11个月89宗IPO募资51亿美元：马来西亚57宗，越南从2宗增到7宗](https://zhangyiming.cloud/news/southeast-asia-ipo-5p1b-11m-2026.html)
+- [奇瑞越南工厂投产：3.19亿美元落地12万辆产能，三期还要投到8.75亿](https://zhangyiming.cloud/news/chery-vietnam-plant-hung-yen-319m.html)
+- [越南前11个月到位外资236亿美元：增长8.9%，注册额和到位数别混用](https://zhangyiming.cloud/news/vietnam-fdi-disbursed-11m-23p6b.html)
+- [泰国商标先检索再递件：60天异议期、10年有效期，中文标还要注音译](https://zhangyiming.cloud/news/thailand-trademark-dip-opposition-guide.html)
+- [越南化妆品通报谁来办？本地责任人、CFS和五年有效期一次说清](https://zhangyiming.cloud/news/vietnam-cosmetic-notification-dav-guide.html)
+- [菲律宾FDA的LTO、CPR、CPN怎么分？先办主体许可，再谈一品一证](https://zhangyiming.cloud/news/philippines-fda-lto-cpr-cpn-guide.html)
+- [马来西亚SIRIM认证怎么走？先询价再工厂审核，获证后一年两次监督](https://zhangyiming.cloud/news/malaysia-sirim-pcs-certification-guide.html)
 - [新加坡Pte Ltd核名与注册：S$15加S$300的官费怎么花](https://zhangyiming.cloud/news/singapore-pte-name-reservation-acra-2026.html)
 - [FORM E原产地证怎么填：RVC不足40%先算累积，再填第8栏](https://zhangyiming.cloud/news/china-asean-form-e-rvc40-filling.html)
 - [泰国TISI强制认证怎么走：进口商申请、验厂抽样和二维码一个都不能少](https://zhangyiming.cloud/news/thailand-tisi-compulsory-certification-steps.html)
@@ -430,4 +440,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-01
+最后更新：2026-12-02
