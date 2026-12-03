@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 359 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 369 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国BOI投资口径打架：副总理说9000亿泰铢，统计数是7965亿](https://zhangyiming.cloud/news/thailand-boi-900b-9months-dec1.html)
+- [菲律宾电子发票进入倒计时：12月1日服务商认证关门，12月31日切换开票](https://zhangyiming.cloud/news/philippines-bir-einvoice-dec1-esp-dec31-pti.html)
+- [印尼27/2026号劳动保护法已生效：定期合同封顶4年，遣散费回到1倍](https://zhangyiming.cloud/news/indonesia-law27-pkwt-severance-dec3.html)
+- [印尼数据中心落地卡在哪：KBLI选错、AMDAL没批，项目会被叫停](https://zhangyiming.cloud/news/indonesia-data-center-kbli-amdal-pbg-guide.html)
+- [立邦12月1日完成印尼首单交割：13.5亿美元资产包，六国还要等审批](https://zhangyiming.cloud/news/indonesia-nippon-paint-ici-acquisition-dec1.html)
+- [越南11月26日新决定把招商转向芯片设计与先进封装，2030年目标有硬数](https://zhangyiming.cloud/news/vietnam-semiconductor-2030-plan-nov26.html)
+- [马来西亚Sdn Bhd用虚拟办公室可以，但市议会执照和ESD不认收信地址](https://zhangyiming.cloud/news/malaysia-sdn-bhd-virtual-office-license-boundary.html)
+- [泰国工厂扩产先看过没过第18条门槛，没过也要走第19条通知](https://zhangyiming.cloud/news/thailand-factory-expansion-section18-19.html)
+- [菲律宾医疗器械标签十项要素：AO 2018-0002 是底线，2026年起还会查实物](https://zhangyiming.cloud/news/philippines-fda-medical-device-label-ao2018-0002.html)
+- [新加坡公司名批下来不等于能用：12个月异议窗，改名限期6周](https://zhangyiming.cloud/news/singapore-company-name-objection-12months-section27.html)
 - [印尼外籍员工许可改走OSS入口：三部门系统打通，材料一致性成了新门槛](https://zhangyiming.cloud/news/indonesia-oss-foreign-worker-integration-2026.html)
 - [越南12月5日换工作许可新规：豁免类别增至18类，内部调动同时收紧](https://zhangyiming.cloud/news/vietnam-decree393-work-permit-exempt-dec5.html)
 - [12月1日起境外投资换表：23份配套文本落地，东南亚设公司先过ODI这关](https://zhangyiming.cloud/news/china-odi-49-order-format-dec1.html)
@@ -440,4 +450,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-02
+最后更新：2026-12-03
