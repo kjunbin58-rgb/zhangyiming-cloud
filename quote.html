@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta name="robots" content="noindex">
-<title>一鸣出海报价系统</title>
-<meta name="description" content="一鸣出海报价系统：按业务类型、目标国别与产品品类在线估算东南亚产品认证、公司注册、商标注册与 ODI 备案的费用区间与周期。费用随品类、受管等级与所需检测项目变化，先看清路径再决定是否启动，避免递件后才发现要补测试，官网 zhangyiming.cloud。">
+<title>漳一鸣出海报价系统</title>
+<meta name="description" content="漳一鸣出海报价系统：按业务类型、目标国别与产品品类在线估算东南亚产品认证、公司注册、商标注册与 ODI 备案的费用区间与周期。费用随品类、受管等级与所需检测项目变化，先看清路径再决定是否启动，避免递件后才发现要补测试，官网 zhangyiming.cloud。">
 <link rel="icon" href="assets/logo.jpg?v=20261030e">
 <style>
 :root{--bg:#060C18;--bg2:#0D1526;--bg3:#111D35;--border:#1E2D4A;--primary:#2563EB;--primary2:#3B82F6;--accent:#06B6D4;--success:#10B981;--danger:#EF4444;--text:#E2E8F0;--text2:#94A3B8;--text3:#475569;color-scheme:dark}
@@ -164,8 +164,8 @@ s.parentNode.insertBefore(el, s);
 <body>
 
 <header class="topbar">
-  <img src="assets/logo.jpg?v=20261030e" alt="一鸣出海">
-  <h1>一鸣出海报价系统</h1>
+  <img src="assets/logo.jpg?v=20261030e" alt="漳一鸣出海">
+  <h1>漳一鸣出海报价系统</h1>
   <div class="sp"></div>
   <button class="tb-btn" id="btnToc">服务目录</button>
   <button class="tb-btn" id="btnTheme">◐ 浅色</button>
@@ -213,7 +213,7 @@ s.parentNode.insertBefore(el, s);
 
 <div class="mask" id="pwMask">
   <div class="pw-box">
-    <img src="assets/logo.jpg?v=20261030e" alt="一鸣出海">
+    <img src="assets/logo.jpg?v=20261030e" alt="漳一鸣出海">
     <h3>请输入访问密码</h3>
     <p>请输入访问密码以查看报价。</p>
     <input type="password" id="pwInput" placeholder="访问密码" autocomplete="off">
@@ -464,7 +464,7 @@ $('#btnExport').onclick=function(){
   ws['!cols']=[{wch:10},{wch:14},{wch:16},{wch:34},{wch:10},{wch:6},{wch:10},{wch:6},{wch:14},{wch:40},{wch:36}];
   var wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'报价单');
   var d=new Date(),ds=d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2);
-  XLSX.writeFile(wb,'一鸣出海报价单_'+ds+'.xlsx');
+  XLSX.writeFile(wb,'漳一鸣出海报价单_'+ds+'.xlsx');
   toast('报价表已生成并开始下载');
 };
 
