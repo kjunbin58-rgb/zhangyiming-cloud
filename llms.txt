@@ -76,8 +76,28 @@
 
 ## 资讯文章
 
-- 共 369 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 389 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [马来西亚第三季零售额同比降1.8%：全年增长预测由3.8%下调至2.4%](https://zhangyiming.cloud/news/malaysia-q3-retail-sales-1p8-drop.html)
+- [越南401号议定12月22日生效：数字技术违规最高罚2亿盾，造假材料另设罚档](https://zhangyiming.cloud/news/vietnam-decree401-digital-fines-dec22.html)
+- [马来西亚竞争法修正案12月1日生效：和解可减罚40%，不配合调查入刑](https://zhangyiming.cloud/news/malaysia-competition-amendment-dec1-mycc.html)
+- [越南专利申请要走31个月PCT节点：越文文本必需，2026年实审请求期限已压缩](https://zhangyiming.cloud/news/vietnam-patent-application-31months-2026.html)
+- [雅加达前10月出口136.8亿美元降5.16%：制造业占96.69%，对泰出口逆势增41.44%](https://zhangyiming.cloud/news/jakarta-exports-jan-oct-13b-drop.html)
+- [世界银行下调菲律宾2026年增长预期至2.5%：10月通胀7.8%，基建延迟拖累](https://zhangyiming.cloud/news/philippines-world-bank-2025-growth-cut.html)
+- [新加坡SAFETY Mark怎么办：33类受管制商品分风险等级，低风险可用SDoC自声明](https://zhangyiming.cloud/news/singapore-cpsr-safety-mark-registration.html)
+- [泰国商标续展按第54条卡3个月窗口：届满后6个月宽展，宽展加缴20%费用](https://zhangyiming.cloud/news/thailand-trademark-renewal-section54-grace.html)
+- [马来西亚商标续展用TME1表格：每类1000令吉，逾期走TME2，注销后还有恢复窗口](https://zhangyiming.cloud/news/malaysia-trademark-renewal-tme1-tme3.html)
+- [越南商标续展提前6个月办：10年一期，连续5年不使用可被第三方申请撤销](https://zhangyiming.cloud/news/vietnam-trademark-renewal-nonuse-5years.html)
+- [越南前11个月注册外资581.1亿美元：新批项目3815个，到位资金另算268亿](https://zhangyiming.cloud/news/vietnam-fdi-registration-58b-11months.html)
+- [泰国海关12月2日启用PSIC：金属废料装船前要第三方验柜，贸易商进口资格同步收紧](https://zhangyiming.cloud/news/thailand-customs-psic-scrap-dec2.html)
+- [越南386号议定12月1日生效：数据产品项目每年上限10亿盾支持，人才薪酬另算](https://zhangyiming.cloud/news/vietnam-decree386-data-incentive-dec1.html)
+- [菲律宾PEZA注册怎么办：先有SEC主体和园区地址，再走eARS递交与20天接受期](https://zhangyiming.cloud/news/philippines-peza-registration-eARS-guide.html)
+- [泰国9月出口384亿美元同比增24%：电子产品领跑，农产品前9月下降1.9%](https://zhangyiming.cloud/news/thailand-exports-sep-24pct-2026.html)
+- [印尼11月制造业PMI升至54.8：新出口订单刷新调查纪录，产能与用工同步扩张](https://zhangyiming.cloud/news/indonesia-nov-pmi-54point8-exports.html)
+- [新加坡商标公告异议期2个月：注册10年，续展窗口在到期前后各6个月](https://zhangyiming.cloud/news/singapore-trademark-application-2month-opposition.html)
+- [菲律宾商标申请要盯30天异议期：10年有效期另有3年与5年使用声明节点](https://zhangyiming.cloud/news/philippines-trademark-application-opposition-guide.html)
+- [泰国BOI申请按投资额分40/60/90工作日：补件30天，证书要在接受后6个月内申领](https://zhangyiming.cloud/news/thailand-boi-application-timeline-docs.html)
+- [印尼商标续展按申请日算10年：到期后6个月宽展需加罚，续展要交使用声明](https://zhangyiming.cloud/news/indonesia-trademark-renewal-10years-use.html)
 - [泰国BOI投资口径打架：副总理说9000亿泰铢，统计数是7965亿](https://zhangyiming.cloud/news/thailand-boi-900b-9months-dec1.html)
 - [菲律宾电子发票进入倒计时：12月1日服务商认证关门，12月31日切换开票](https://zhangyiming.cloud/news/philippines-bir-einvoice-dec1-esp-dec31-pti.html)
 - [印尼27/2026号劳动保护法已生效：定期合同封顶4年，遣散费回到1倍](https://zhangyiming.cloud/news/indonesia-law27-pkwt-severance-dec3.html)
@@ -450,4 +470,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-03
+最后更新：2026-12-05
