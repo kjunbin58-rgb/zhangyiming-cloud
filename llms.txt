@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 389 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 399 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [菲律宾FDA认证要本地持证人：什么条件、换人有多麻烦](https://zhangyiming.cloud/news/philippines-fda-local-holder-requirements.html)
+- [菲律宾公司注册外资比例：40%是底线，负面清单才是开关](https://zhangyiming.cloud/news/philippines-foreign-equity-40pct-finl-13.html)
+- [菲律宾FDA认证办理多少钱：三笔钱分开算，别只问总价](https://zhangyiming.cloud/news/philippines-fda-certification-cost-2026.html)
+- [泰国FDA认证多少钱：100泰铢官费之外还有几笔](https://zhangyiming.cloud/news/thailand-fda-cosmetic-notification-cost.html)
+- [泰国外资持股49%：BOI、FBL、条约通道怎么选](https://zhangyiming.cloud/news/thailand-foreign-shareholding-49-three-routes.html)
+- [菲律宾BIR注册流程：税号、发票、账簿三样要一起办](https://zhangyiming.cloud/news/philippines-bir-registration-flow-tin-invoice-books.html)
+- [马来西亚公司注册：本地董事和公司秘书，两个位置不能空](https://zhangyiming.cloud/news/malaysia-sdn-bhd-resident-director-secretary.html)
+- [印尼公司注册：实缴25亿盾、投资额100亿盾，两个数别混](https://zhangyiming.cloud/news/indonesia-pt-pma-paidup-2p5b-investment-10b.html)
+- [泰国TISI认证要审厂：这五项不自查，白跑一轮](https://zhangyiming.cloud/news/thailand-tisi-factory-audit-five-checks.html)
+- [ODI备案怎么办：境内三道门走完，钱才出得去](https://zhangyiming.cloud/news/odi-filing-three-gates-300m-threshold.html)
 - [马来西亚第三季零售额同比降1.8%：全年增长预测由3.8%下调至2.4%](https://zhangyiming.cloud/news/malaysia-q3-retail-sales-1p8-drop.html)
 - [越南401号议定12月22日生效：数字技术违规最高罚2亿盾，造假材料另设罚档](https://zhangyiming.cloud/news/vietnam-decree401-digital-fines-dec22.html)
 - [马来西亚竞争法修正案12月1日生效：和解可减罚40%，不配合调查入刑](https://zhangyiming.cloud/news/malaysia-competition-amendment-dec1-mycc.html)
@@ -470,4 +480,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-05
+最后更新：2026-12-06
