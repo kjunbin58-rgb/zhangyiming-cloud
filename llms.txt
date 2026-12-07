@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 399 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 409 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [菲律宾公司年审多少钱：按时申报免费，逾期另算](https://zhangyiming.cloud/news/philippines-annual-audit-cost-sec-mc9-2026.html)
+- [菲律宾PS ICC认证和FDA不是一回事：先看产品归谁管](https://zhangyiming.cloud/news/philippines-ps-icc-vs-fda-product-scope-2026.html)
+- [菲律宾公司注册流程：六步走完别跳步](https://zhangyiming.cloud/news/philippines-company-registration-six-steps-2026.html)
+- [泰国FDA认证流程：本地进口商和通报号怎么排](https://zhangyiming.cloud/news/thailand-fda-certification-process-local-importer-2026.html)
+- [泰国公司注册要几个股东：两人起，外资过半另算](https://zhangyiming.cloud/news/thailand-company-registration-shareholders-two-2026.html)
+- [菲律宾FDA认证要多久：LTO与CPR分开算](https://zhangyiming.cloud/news/philippines-fda-certification-timeline-lto-cpr.html)
+- [越南公司注册流程：IRC和ERC今年换了顺序](https://zhangyiming.cloud/news/vietnam-company-registration-irc-erc-order-2026.html)
+- [ODI备案和境外公司注册谁先谁后：主体先定，钱后出境](https://zhangyiming.cloud/news/odi-filing-vs-offshore-company-registration-sequence.html)
+- [泰国FBL和BOI区别：一个管经营，一个管优惠](https://zhangyiming.cloud/news/thailand-fbl-vs-boi-difference-2026.html)
+- [印尼SNI认证要本地公司吗：代表资格和双证一次说清](https://zhangyiming.cloud/news/indonesia-sni-certification-local-representative-2026.html)
 - [菲律宾FDA认证要本地持证人：什么条件、换人有多麻烦](https://zhangyiming.cloud/news/philippines-fda-local-holder-requirements.html)
 - [菲律宾公司注册外资比例：40%是底线，负面清单才是开关](https://zhangyiming.cloud/news/philippines-foreign-equity-40pct-finl-13.html)
 - [菲律宾FDA认证办理多少钱：三笔钱分开算，别只问总价](https://zhangyiming.cloud/news/philippines-fda-certification-cost-2026.html)
@@ -480,4 +490,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-06
+最后更新：2026-12-07
