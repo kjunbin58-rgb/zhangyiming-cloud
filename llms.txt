@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 409 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 419 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [菲律宾FDA认证要什么材料：LTO和CPR分开备](https://zhangyiming.cloud/news/philippines-fda-certification-requirements-2026.html)
+- [菲律宾BIR每月报什么税：三张表盯紧日期](https://zhangyiming.cloud/news/philippines-bir-monthly-tax-filing-2026.html)
+- [菲律宾公司注册要多少钱：四项费用拆开看](https://zhangyiming.cloud/news/philippines-company-registration-cost-breakdown-2026.html)
+- [泰国TISI认证流程：强制目录内先定本地代表](https://zhangyiming.cloud/news/thailand-tisi-certification-process-2026.html)
+- [泰国公司注册多少钱：注册资本不是花掉的钱](https://zhangyiming.cloud/news/thailand-company-registration-cost-2026.html)
+- [菲律宾PEZA入驻：先看园区和出口比例](https://zhangyiming.cloud/news/philippines-peza-registration-incentives-2026.html)
+- [马来SIRIM认证多少钱：测试项按品类定](https://zhangyiming.cloud/news/malaysia-sirim-certification-cost-2026.html)
+- [泰国FDA认证要本地进口商吗：持证主体先定](https://zhangyiming.cloud/news/thailand-fda-certification-local-importer-2026.html)
+- [泰国BOI申请流程：先判行业再谈优惠](https://zhangyiming.cloud/news/thailand-boi-application-process-2026.html)
+- [ODI备案怎么办：境内三步走完再出境](https://zhangyiming.cloud/news/odi-filing-process-three-steps-2026.html)
 - [菲律宾公司年审多少钱：按时申报免费，逾期另算](https://zhangyiming.cloud/news/philippines-annual-audit-cost-sec-mc9-2026.html)
 - [菲律宾PS ICC认证和FDA不是一回事：先看产品归谁管](https://zhangyiming.cloud/news/philippines-ps-icc-vs-fda-product-scope-2026.html)
 - [菲律宾公司注册流程：六步走完别跳步](https://zhangyiming.cloud/news/philippines-company-registration-six-steps-2026.html)
@@ -490,4 +500,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-07
+最后更新：2026-12-08
