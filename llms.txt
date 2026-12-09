@@ -76,8 +76,17 @@
 
 ## 资讯文章
 
-- 共 419 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 428 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国公司注册多少钱，注册资本不是花掉的钱](https://zhangyiming.cloud/news/thailand-company-registration-cost-not-capital.html)
+- [菲律宾公司注册流程：六步走完别跳步](https://zhangyiming.cloud/news/philippines-company-registration-six-steps.html)
+- [菲律宾FDA认证办理多少钱，钱花在哪三项](https://zhangyiming.cloud/news/philippines-fda-certification-cost-breakdown.html)
+- [泰国BOI申请流程：先判行业再谈优惠](https://zhangyiming.cloud/news/thailand-boi-application-industry-first.html)
+- [ODI备案和境外公司注册，谁先谁后](https://zhangyiming.cloud/news/odi-filing-and-overseas-registration-order.html)
+- [泰国FDA认证流程：先有本地进口商再报](https://zhangyiming.cloud/news/thailand-fda-certification-local-importer-first.html)
+- [马来西亚Sdn Bhd注册：股东董事和注册资本](https://zhangyiming.cloud/news/malaysia-sdn-bhd-incorporation-guide.html)
+- [泰国公司年审报税：财务报表按财年交](https://zhangyiming.cloud/news/thailand-annual-audit-and-tax-filing.html)
+- [菲律宾公司年审多少钱，逾期罚款比年费贵](https://zhangyiming.cloud/news/philippines-annual-report-late-penalty.html)
 - [菲律宾FDA认证要什么材料：LTO和CPR分开备](https://zhangyiming.cloud/news/philippines-fda-certification-requirements-2026.html)
 - [菲律宾BIR每月报什么税：三张表盯紧日期](https://zhangyiming.cloud/news/philippines-bir-monthly-tax-filing-2026.html)
 - [菲律宾公司注册要多少钱：四项费用拆开看](https://zhangyiming.cloud/news/philippines-company-registration-cost-breakdown-2026.html)
@@ -500,4 +509,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-08
+最后更新：2026-12-09
