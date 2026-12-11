@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 439 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 449 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国FBL申请流程：外资经营范围要单独批](https://zhangyiming.cloud/news/thailand-fbl-foreign-business-license-process.html)
+- [菲律宾PEZA和BOI优惠对比：注册地和出口额决定](https://zhangyiming.cloud/news/philippines-peza-vs-boi-comparison.html)
+- [菲律宾BIR税务登记流程：TIN和发票许可都要办](https://zhangyiming.cloud/news/philippines-bir-tax-registration-process.html)
+- [ODI年度申报和存量权益登记：投完不是结束](https://zhangyiming.cloud/news/odi-annual-report-and-compliance.html)
+- [泰国工作许可：外籍董事要办Work Permit](https://zhangyiming.cloud/news/thailand-work-permit-foreign-director.html)
+- [泰国VAT登记和申报：年营收超门槛要注册](https://zhangyiming.cloud/news/thailand-vat-registration-and-filing.html)
+- [越南工作许可和用工登记：外籍员工要办Work Permit](https://zhangyiming.cloud/news/vietnam-work-permit-and-labor-registration.html)
+- [马来西亚Halal认证流程：食品出口要办JAKIM](https://zhangyiming.cloud/news/malaysia-halal-certification-process.html)
+- [马来西亚公司年审报税：年度报告和税务申报分开](https://zhangyiming.cloud/news/malaysia-annual-return-and-tax-filing.html)
+- [越南进出口许可和海关登记：外贸企业要办](https://zhangyiming.cloud/news/vietnam-import-export-license-customs.html)
 - [菲律宾FDA认证食品类：LTO和食品注册证分开办](https://zhangyiming.cloud/news/ph-fda-food-registration-1210.html)
 - [泰国公司注册经营范围：写宽了反而过不了审](https://zhangyiming.cloud/news/th-company-business-scope-1210.html)
 - [菲律宾公司注册核名：名字预留后还要窗口确认](https://zhangyiming.cloud/news/ph-company-name-reservation-1210.html)
@@ -520,4 +530,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-10
+最后更新：2026-12-11
