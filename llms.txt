@@ -76,8 +76,28 @@
 
 ## 资讯文章
 
-- 共 449 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 469 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国BOI有什么好处，免所得税不是自动的](https://zhangyiming.cloud/news/th-boi-incentives-not-automatic-1213.html)
+- [泰国FDA认证医疗器械：分类先定再报](https://zhangyiming.cloud/news/th-fda-device-classification-1213.html)
+- [泰国公司注册资本：首期实缴25%怎么打款](https://zhangyiming.cloud/news/th-company-paid-up-capital-1213.html)
+- [菲律宾FDA认证化妆品：CPN通报和LTO分开办](https://zhangyiming.cloud/news/ph-fda-cosmetic-cpn-1213.html)
+- [菲律宾公司注册地址：实际地址被核查](https://zhangyiming.cloud/news/ph-company-registered-address-1213.html)
+- [印尼公司注册PT PMA：外资持股和章程怎么写](https://zhangyiming.cloud/news/id-pt-pma-registration-1213.html)
+- [越南公司注册：ERC和IRC先办哪个](https://zhangyiming.cloud/news/vn-company-erc-irc-order-1213.html)
+- [泰国公司注册后银行开户：董事到场和材料清单](https://zhangyiming.cloud/news/th-company-bank-account-1213.html)
+- [ODI备案没办，个人卡付注册资本只讲后果](https://zhangyiming.cloud/news/odi-personal-card-payment-risk-1213.html)
+- [菲律宾BIR发票：销售发票和收据怎么开](https://zhangyiming.cloud/news/ph-bir-invoice-types-1213.html)
+- [泰国TISI认证要审厂吗：工厂这五项先自查](https://zhangyiming.cloud/news/th-tisi-factory-audit-1212.html)
+- [泰国FDA认证多少钱，进口商这一环别漏](https://zhangyiming.cloud/news/th-fda-certification-cost-1212.html)
+- [泰国公司注册流程：股东和地址先定死](https://zhangyiming.cloud/news/th-company-registration-flow-1212.html)
+- [菲律宾FDA认证要多久，卡在审厂还是资料](https://zhangyiming.cloud/news/ph-fda-certification-timeline-1212.html)
+- [菲律宾公司注册外资比例，40%这条线怎么算](https://zhangyiming.cloud/news/ph-company-foreign-ownership-40-line-1212.html)
+- [印尼SNI认证多少钱，测试项按品类定](https://zhangyiming.cloud/news/id-sni-certification-cost-1212.html)
+- [泰国公司注册49%上限，剩下51%怎么合规](https://zhangyiming.cloud/news/th-foreign-ownership-49-limit-1212.html)
+- [菲律宾公司年审和审计：年报4月15日前要交](https://zhangyiming.cloud/news/ph-annual-report-and-audit-1212.html)
+- [ODI备案被退回，材料漏这三项是常见原因](https://zhangyiming.cloud/news/odi-filing-rejection-reasons-1212.html)
+- [菲律宾PS ICC认证和FDA区别，不是两张重复的证](https://zhangyiming.cloud/news/ph-ps-icc-vs-fda-1212.html)
 - [泰国FBL申请流程：外资经营范围要单独批](https://zhangyiming.cloud/news/thailand-fbl-foreign-business-license-process.html)
 - [菲律宾PEZA和BOI优惠对比：注册地和出口额决定](https://zhangyiming.cloud/news/philippines-peza-vs-boi-comparison.html)
 - [菲律宾BIR税务登记流程：TIN和发票许可都要办](https://zhangyiming.cloud/news/philippines-bir-tax-registration-process.html)
@@ -530,4 +550,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-11
+最后更新：2026-12-13
