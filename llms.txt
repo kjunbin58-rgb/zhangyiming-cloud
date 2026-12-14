@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 469 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 479 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国TISI认证多少钱，测试和审厂分开算](https://zhangyiming.cloud/news/th-tisi-certification-cost-1214.html)
+- [泰国FDA认证流程：先有本地进口商再报](https://zhangyiming.cloud/news/th-fda-registration-flow-1214.html)
+- [泰国公司注册多少钱，注册资本不是花掉的钱](https://zhangyiming.cloud/news/th-company-registration-cost-1214.html)
+- [菲律宾公司注册流程：六步走完别跳步](https://zhangyiming.cloud/news/ph-company-registration-flow-1214.html)
+- [菲律宾FDA认证办理多少钱，三项费用拆开看](https://zhangyiming.cloud/news/ph-fda-certification-cost-1214.html)
+- [印尼SNI认证流程：本地主体是前置条件](https://zhangyiming.cloud/news/id-sni-certification-flow-1214.html)
+- [越南化妆品通报要多久，配方和标签先过关](https://zhangyiming.cloud/news/vn-cosmetic-notification-timeline-1214.html)
+- [ODI备案和境外公司注册，谁先谁后](https://zhangyiming.cloud/news/odi-filing-before-registration-1214.html)
+- [泰国FBL和BOI区别，一个管经营一个管优惠](https://zhangyiming.cloud/news/th-fbl-vs-boi-1214.html)
+- [菲律宾PEZA入驻，先看园区和出口比例](https://zhangyiming.cloud/news/ph-peza-registration-1214.html)
 - [泰国BOI有什么好处，免所得税不是自动的](https://zhangyiming.cloud/news/th-boi-incentives-not-automatic-1213.html)
 - [泰国FDA认证医疗器械：分类先定再报](https://zhangyiming.cloud/news/th-fda-device-classification-1213.html)
 - [泰国公司注册资本：首期实缴25%怎么打款](https://zhangyiming.cloud/news/th-company-paid-up-capital-1213.html)
@@ -550,4 +560,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-13
+最后更新：2026-12-14
