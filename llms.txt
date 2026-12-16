@@ -76,8 +76,28 @@
 
 ## 资讯文章
 
-- 共 479 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 499 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国FDA认证要什么材料，进口商先落实](https://zhangyiming.cloud/news/th-fda-material-list-1216.html)
+- [菲律宾PS ICC认证要工厂审查吗，先看产品类别](https://zhangyiming.cloud/news/ph-ps-icc-factory-audit-1216.html)
+- [菲律宾BIR每月报什么税，节点记进日历](https://zhangyiming.cloud/news/ph-bir-monthly-filing-1216.html)
+- [菲律宾公司注册注册资本要多少，别为面子填高](https://zhangyiming.cloud/news/ph-company-capital-1216.html)
+- [菲律宾FDA认证要送样检测吗，看产品类别](https://zhangyiming.cloud/news/ph-fda-sample-test-1216.html)
+- [印尼SNI认证要工厂审核吗，先看强制清单](https://zhangyiming.cloud/news/id-sni-factory-audit-1216.html)
+- [越南公司注册多少钱，ERC和IRC费用分开算](https://zhangyiming.cloud/news/vn-company-registration-cost-1216.html)
+- [ODI备案办完怎么把钱汇出去，银行这步别漏](https://zhangyiming.cloud/news/odi-capital-outflow-bank-1216.html)
+- [泰国TISI认证哪些产品要做，先看强制清单](https://zhangyiming.cloud/news/th-tisi-mandatory-list-1216.html)
+- [泰国公司注册要几个发起人，股东怎么配](https://zhangyiming.cloud/news/th-company-promoter-shareholder-1216.html)
+- [泰国FDA认证进口商，本地资质先落实](https://zhangyiming.cloud/news/th-fda-importer-requirement-1215.html)
+- [菲律宾BIR注册流程，税号和发票一起办](https://zhangyiming.cloud/news/ph-bir-registration-flow-1215.html)
+- [菲律宾公司注册股东和董事，几个人怎么配](https://zhangyiming.cloud/news/ph-company-shareholder-director-1215.html)
+- [菲律宾公司注册要多少钱，四项费用拆开看](https://zhangyiming.cloud/news/ph-company-registration-cost-1215.html)
+- [菲律宾FDA认证要本地公司，进口主体这一环](https://zhangyiming.cloud/news/ph-fda-local-importer-1215.html)
+- [越南公司注册条件，ERC和IRC先分清](https://zhangyiming.cloud/news/vn-company-registration-conditions-1215.html)
+- [马来SIRIM认证多少钱，测试项按品类定](https://zhangyiming.cloud/news/my-sirim-certification-cost-1215.html)
+- [ODI备案怎么办，境内三步走完再出境](https://zhangyiming.cloud/news/odi-filing-steps-1215.html)
+- [泰国BOI申请流程，先判行业再谈优惠](https://zhangyiming.cloud/news/th-boi-application-flow-1215.html)
+- [泰国公司注册要什么材料，清单一次备齐](https://zhangyiming.cloud/news/th-company-registration-docs-1215.html)
 - [泰国TISI认证多少钱，测试和审厂分开算](https://zhangyiming.cloud/news/th-tisi-certification-cost-1214.html)
 - [泰国FDA认证流程：先有本地进口商再报](https://zhangyiming.cloud/news/th-fda-registration-flow-1214.html)
 - [泰国公司注册多少钱，注册资本不是花掉的钱](https://zhangyiming.cloud/news/th-company-registration-cost-1214.html)
@@ -560,4 +580,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-14
+最后更新：2026-12-16
