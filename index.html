@@ -219,10 +219,12 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
 .map-container{display:flex;height:500px;border-radius:20px;overflow:hidden;border:1px solid var(--border-main);position:relative;max-width:100%;margin:0 auto}
 .stylized-map{flex:1;position:relative;background:url('assets/sea-map-bg.jpg') center/cover no-repeat;opacity:.98;width:100%;height:100%}
 .hotspot{position:absolute;width:18px;height:18px;background:#FF3333;border:2px solid #fff;border-radius:50%;box-shadow:0 0 18px #FF3333;animation:ripple 2s infinite;cursor:pointer;z-index:2;transform:translate(-50%,-50%)}
+a.hotspot{display:block;text-decoration:none}
 @keyframes ripple{0%{box-shadow:0 0 0 0 rgba(255,51,51,.6)}100%{box-shadow:0 0 0 22px rgba(255,51,51,0)}}
 .hotspot[data-country="越南"]{top:19%;left:34%}
 .hotspot[data-country="泰国"]{top:34%;left:25%}
 .hotspot[data-country="马来西亚"]{top:63%;left:26%}
+.hotspot[data-country="新加坡"]{top:72%;left:30%}
 .hotspot[data-country="菲律宾"]{top:39%;left:68%}
 .hotspot[data-country="印尼"]{top:89%;left:37%}
 .map-sidebar{flex:1;background:#fff;padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;border-left:3px solid var(--rj-green)}
@@ -230,6 +232,8 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
 .map-country-img:hover{transform:scale(1.02)}
 .map-country-name{font-size:2rem;font-weight:900;color:var(--rj-green);margin:0;padding:0}
 .map-country-desc{font-size:1rem;line-height:1.7;text-align:center;margin:0;padding:0;width:100%}
+.map-country-link{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:#0a69da;text-decoration:none;border-bottom:1px solid rgba(10,105,218,.3);padding-bottom:2px}
+.map-country-link:hover{color:#0a69da;border-bottom-color:#0a69da}
 
 /* ===== 客户 ===== */
 .rj-customers{background-color:var(--customer-bg);padding:60px 10%;margin-bottom:30px;width:100vw;margin-left:calc(50% - 50vw)}
@@ -699,16 +703,13 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
   </div>
   <div class="map-container">
     <div class="stylized-map">
-      <div class="hotspot" data-country="越南" data-img="assets/country-vn.jpg" data-info="卫生部认证、MIC认证、工商合规注册、税务申报"></div>
-      <div class="hotspot" data-country="泰国" data-img="assets/country-th.jpg" data-info="FDA全品类认证、TISI电器认证、工商合规注册、税务申报"></div>
-      <div class="hotspot" data-country="马来西亚" data-img="assets/country-my.jpg" data-info="NPRA化妆品、SIRIM电器、MDA医疗器械认证、工商财税一体化"></div>
-      <div class="hotspot" data-country="菲律宾" data-img="assets/country-ph.jpg?v=20261030c" data-info="FDA认证、BPS电器合规、工商合规注册、税务申报"></div>
-      <div class="hotspot" data-country="印尼" data-img="assets/country-id.jpg?v=20261030b" data-info="公司注册、税务申报、本地场地租赁、BPOM全品类认证、SNI电器、本土合规落地"></div>
-    </div>
+      <a class="hotspot" href="co-vn.html" aria-label="进入越南国家服务" data-country="越南" data-img="assets/country-vn.jpg" data-info="卫生部认证、MIC认证、工商合规注册、税务申报"></a><a class="hotspot" href="co-th.html" aria-label="进入泰国国家服务" data-country="泰国" data-img="assets/country-th.jpg" data-info="FDA全品类认证、TISI电器认证、工商合规注册、税务申报"></a><a class="hotspot" href="co-my.html" aria-label="进入马来西亚国家服务" data-country="马来西亚" data-img="assets/country-my.jpg" data-info="NPRA化妆品、SIRIM电器、MDA医疗器械认证、工商财税一体化"></a><a class="hotspot" href="co-ph.html" aria-label="进入菲律宾国家服务" data-country="菲律宾" data-img="assets/country-ph.jpg?v=20261030c" data-info="FDA认证、BPS电器合规、工商合规注册、税务申报"></a><a class="hotspot" href="co-id.html" aria-label="进入印尼国家服务" data-country="印尼" data-img="assets/country-id.jpg?v=20261030b" data-info="公司注册、税务申报、本地场地租赁、BPOM全品类认证、SNI电器、本土合规落地"></a>
+      <a class="hotspot" href="co-sg.html" aria-label="进入新加坡国家服务" data-country="新加坡" data-img="assets/country-sg.jpg" data-info="公司注册、税务申报、EP工作准证配套、本地合规落地"></a></div>
     <div id="map-sidebar" class="map-sidebar">
       <img decoding="async" src="assets/country-id.jpg?v=20261030b" class="map-country-img" alt="印尼">
       <div class="map-country-name">印尼</div>
       <div class="map-country-desc">公司注册、税务申报、本地场地租赁、BPOM全品类认证、SNI电器、本土合规落地</div>
+      <a class="map-country-link" href="co-id.html">进入印尼国家服务 →</a>
     </div>
   </div>
 </section>
@@ -1033,8 +1034,9 @@ function showStep(step){
 /* ===== 地图热点 ===== */
 document.querySelectorAll('.hotspot').forEach(function(spot){
   spot.addEventListener('mouseover',function(){
-    var country=spot.dataset.country, imgUrl=spot.dataset.img, info=spot.dataset.info;
-    document.getElementById('map-sidebar').innerHTML="<img decoding='async' src='"+imgUrl+"' class='map-country-img' alt='"+country+"'><div class='map-country-name'>"+country+"</div><div class='map-country-desc'>"+info+"</div>";
+    var country=spot.dataset.country, imgUrl=spot.dataset.img, info=spot.dataset.info, href=spot.getAttribute('href')||'';
+    var link=href?("<a class='map-country-link' href='"+href+"'>进入"+country+"国家服务 →</a>"):'';
+    document.getElementById('map-sidebar').innerHTML="<img decoding='async' src='"+imgUrl+"' class='map-country-img' alt='"+country+"'><div class='map-country-name'>"+country+"</div><div class='map-country-desc'>"+info+"</div>"+link;
   });
 });
 
