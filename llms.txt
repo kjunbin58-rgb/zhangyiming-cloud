@@ -76,8 +76,28 @@
 
 ## 资讯文章
 
-- 共 509 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 529 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [ODI备案怎么办：发改委、商务部、外汇登记三步走完再出境](https://zhangyiming.cloud/news/odi-filing-three-steps-1218.html)
+- [泰国FDA认证流程：先定本地进口商，再按产品分类送样](https://zhangyiming.cloud/news/th-fda-certification-flow-1218.html)
+- [菲律宾公司注册流程：名称预核、SEC、BIR、市长许可六步别跳](https://zhangyiming.cloud/news/ph-company-registration-flow-1218.html)
+- [菲律宾FDA认证办理多少钱：官费、本地持证和检测三项拆开看](https://zhangyiming.cloud/news/ph-fda-certification-cost-1218.html)
+- [印尼卡拉旺电池工厂投产：首期6.9吉瓦时，规划扩到15吉瓦时](https://zhangyiming.cloud/news/id-karawang-battery-plant-2026.html)
+- [泰国BOI加速通道放宽：A类业务投资10亿泰铢以上可申请，6个月内实投20%](https://zhangyiming.cloud/news/th-boi-fastpass-one-billion-baht.html)
+- [菲律宾BOI把2027年获批投资目标定到1.2万亿比索，前11个月已批1.003万亿](https://zhangyiming.cloud/news/ph-boi-2027-approval-target.html)
+- [越南第49号决定12月15日生效：投资项目技术认定要交12个月有效鉴定证书](https://zhangyiming.cloud/news/vn-decision-49-2026-technology-appraisal.html)
+- [泰国公司注册新要求：外资参股或设外籍授权董事，要补三个月银行流水](https://zhangyiming.cloud/news/th-dbd-order-2-2569-bank-statement.html)
+- [菲律宾BIR新规：12月16日起暂停新开税务审计，1月15日恢复](https://zhangyiming.cloud/news/ph-bir-rmo-32-2026-audit-pause.html)
+- [马来西亚Sdn Bhd注册指南：一名董事一名股东可注册，外资持股与业务类别挂钩](https://zhangyiming.cloud/news/my-sdn-bhd-registration-guide.html)
+- [印尼PT PMA注册外资比例：负面清单定上限，持股与业务、经营范围要一起配](https://zhangyiming.cloud/news/id-pt-pma-foreign-ownership-guide.html)
+- [泰国公司注册材料清单2026版：DBD五步走，反代持文件外资公司必交](https://zhangyiming.cloud/news/th-company-registration-documents-2026.html)
+- [菲律宾公司注册一天办完吗：eSPARC线上注册步骤和材料清单，赶一日通道要自查什么](https://zhangyiming.cloud/news/ph-company-registration-one-day-guide.html)
+- [泰国内阁批准反贿赂税收禁令：贿赂支出国内外一律不得税前扣除，NACC另按176条追责](https://zhangyiming.cloud/news/th-anti-bribery-tax-deduction-ban.html)
+- [泰国皇家法令813生效：国内展会摊位费双倍扣除，10月至明年展会费用可退税](https://zhangyiming.cloud/news/th-exhibition-cost-double-deduction.html)
+- [菲律宾SEC下调证券注册费：0.02%封顶100万比索，小型发行人费用减80%](https://zhangyiming.cloud/news/ph-sec-registration-fee-cut-2027.html)
+- [泰国DBD反代持新规8月生效：外资低于50%的公司注册要交投资说明函和泰籍股东对账单](https://zhangyiming.cloud/news/th-dbd-order-2569-nominee-documents.html)
+- [菲律宾SEC接受电子公证文件：注册和变更材料走eSPARC、eAMEND上传，10月19日起运行](https://zhangyiming.cloud/news/ph-sec-electronic-notarization-jmc1.html)
+- [菲律宾SEC上线eSPARC Dynamic：新系统自动分流，符合条件公司注册一天批](https://zhangyiming.cloud/news/ph-sec-esparc-dynamic-one-day.html)
 - [印尼SNI认证多少钱：申请、测试、审厂三项费用拆解，强制清单产品先自查](https://zhangyiming.cloud/news/id-sni-certification-cost-guide.html)
 - [ODI备案三步走：发改委、商务部门、外汇登记，境外公司注册前钱怎么合规出境](https://zhangyiming.cloud/news/odi-three-steps-foreign-investment.html)
 - [泰国BOI末班车决策指南：投资额、股权、业务三张表，12月31日前送件怎么判断](https://zhangyiming.cloud/news/th-boi-deadline-decision-guide.html)
@@ -590,4 +610,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-17
+最后更新：2026-12-18
