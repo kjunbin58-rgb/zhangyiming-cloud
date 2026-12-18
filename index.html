@@ -418,6 +418,10 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
 .home-faq-a{font-size:13.5px;color:var(--text-main);line-height:1.75;margin:6px 0 0 28px;padding-right:2px}
 .home-faq-more{display:inline-block;margin-top:2px;font-size:13px;font-weight:600;color:var(--rj-blue);text-decoration:none}
 .home-faq-more:hover{text-decoration:underline}
+.home-faq-item[hidden]{display:none}
+.home-faq-toggle-wrap{text-align:center;margin-top:18px}
+.home-faq-toggle{background:#f3f7fd;border:1px solid rgba(10,105,218,.25);color:var(--rj-blue);font-size:14px;font-weight:600;padding:10px 26px;border-radius:22px;cursor:pointer;transition:all .2s}
+.home-faq-toggle:hover{background:var(--rj-blue);color:#fff;border-color:var(--rj-blue)}
 @media (max-width:820px){
   .home-news,.home-faq{padding-left:5%;padding-right:5%}
   .home-news-row{grid-template-columns:70px 1fr;gap:12px}
@@ -734,24 +738,42 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
     <p class="section-desc">东南亚公司注册、产品认证、ODI 备案的高频问题</p>
   </div>
   <div class="home-faq-list">
-  <details class="home-faq-item"><summary class="home-faq-q">漳一鸣出海是做什么的？</summary><p class="home-faq-a">漳一鸣出海（漳一鸣（厦门）网络科技有限公司）专注东南亚六国企业服务：菲律宾、印尼、泰国、越南、马来西亚、新加坡的公司注册、产品认证、ODI 境外投资备案和商标注册，官网 zhangyiming.cloud。</p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">在菲律宾注册公司要多久？</summary><p class="home-faq-a">菲律宾 SEC 的 eSPARC 系统按提交信息自动分流：材料齐、符合条件的一日注册当天批；需要补充材料或评估的转标准注册，按常规周期审。关键是提交前按清单把材料一次备齐。<a class="home-faq-more" href="co-ph.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">印尼公司注册需要什么条件？</summary><p class="home-faq-a">外资在印尼注册 PT PMA，要看负面清单定外资比例、按 KBLI 定经营范围、满足注册资本下限要求，并通过 OSS 系统提交 NIB 营业执照申请。外资公司还要做实益所有人申报。<a class="home-faq-more" href="co-id.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">泰国公司注册要什么材料？</summary><p class="home-faq-a">泰国公司注册向 DBD 提交：公司名称预核、章程、股东和董事名单、注册资本证明、注册地址证明。外资持股低于 50% 或有外籍授权董事的，2026 年 8 月起还要交投资说明函和泰籍股东三个月银行对账单。<a class="home-faq-more" href="co-th.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">越南公司注册流程是什么？</summary><p class="home-faq-a">越南外资公司注册先拿投资登记证（IRC），再办企业登记证（ERC），之后做税务登记和银行开户。部分行业需要投资审批，经营范围按行业清单核对。<a class="home-faq-more" href="co-vn.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">马来西亚公司注册多少钱？</summary><p class="home-faq-a">马来西亚 Sdn Bhd 注册资本 1 令吉起，实际按业务需要定。费用主要是 SSM 登记费、秘书服务费和注册地址费，外资还要看行业准入和董事股东安排。<a class="home-faq-more" href="co-my.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">新加坡公司注册要什么？</summary><p class="home-faq-a">新加坡公司注册需要至少 1 名本地常驻董事、1 名股东、公司秘书和注册地址。外资可 100% 持股，注册通过 ACRA 线上办理，通常 1-2 个工作日批。<a class="home-faq-more" href="co-sg.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">菲律宾 FDA 认证要多久？</summary><p class="home-faq-a">周期取决于资料是否一次过和是否需要现场核查。LTO 先行、CPR 排队，补件每轮都会加时间。产品分类定错或本地持证方没定好，是常见的卡点。<a class="home-faq-more" href="cert-ph-fda.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">印尼 SNI 认证怎么办？</summary><p class="home-faq-a">印尼 SNI 认证要先看产品是否在强制清单内：在清单的必须认证才能销售。流程包括申请、样品测试、工厂审核和发证，部分产品还要做长期监督审核。<a class="home-faq-more" href="cert-id-sni.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">泰国 TISI 认证要多少？</summary><p class="home-faq-a">泰国 TISI 认证按产品类别和强制清单定，涉及样品测试和工厂审核。周期和费用看产品复杂度和是否需要工厂检查，强制清单产品须认证后才能进口和销售。<a class="home-faq-more" href="cert-th-tisi.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">马来西亚 SIRIM 认证怎么申请？</summary><p class="home-faq-a">马来西亚 SIRIM 认证由 SIRIM QAS 办理，涉及产品测试、工厂审核和证书维护。产品类别不同路径不同，电器、医疗器械等要按对应法规走。<a class="home-faq-more" href="cert-my-sirim.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">东南亚公司注册的外资比例怎么定？</summary><p class="home-faq-a">各国规则不同：菲律宾看 DTI 负面清单，普通行业外资可到 60%，清单内压到 40% 以下；泰国《外国人商业法》分三类清单，清单内一般卡 49%，要多数股权走 BOI 豁免；印尼按负面清单定 PT PMA 的外资上限。</p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">ODI 境外投资备案的三步是什么？</summary><p class="home-faq-a">发改委备案、商务部门《企业境外投资证书》、银行外汇登记。三步走完才能把钱合规汇出，顺序不能乱。备案材料要提前准备投资计划和境外公司章程。<a class="home-faq-more" href="odi.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">东南亚商标注册怎么办理？</summary><p class="home-faq-a">各国商标注册各有体系：菲律宾 IPOPHL、印尼 DJKI、泰国 DIP、马来 MyIPO、越南 IPVietnam、新加坡 IPOS。一般先做商标检索再提交申请，各国审查周期 6-18 个月不等。<a class="home-faq-more" href="ip.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">找代办和自己办有什么区别？</summary><p class="home-faq-a">自己办要摸清各国监管清单、文件格式和审批节奏，材料不合格要反复补件；代办有本地团队对接监管和窗口，按标准化流程交付，周期和材料一次说清，减少返工。<a class="home-faq-more" href="contact.html">查看详情 →</a></p></details>
-  <details class="home-faq-item"><summary class="home-faq-q">产品认证和公司注册哪个先办？</summary><p class="home-faq-a">分情况：做本地销售的产品要先拿认证才能上架和清关，通常公司注册（或本地持证方）是认证的前置条件；跨境电商模式路径不同，要按产品和市场定顺序。<a class="home-faq-more" href="product-certification.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq><summary class="home-faq-q">漳一鸣出海是做什么的？</summary><p class="home-faq-a">漳一鸣出海（漳一鸣（厦门）网络科技有限公司）专注东南亚六国企业服务：菲律宾、印尼、泰国、越南、马来西亚、新加坡的公司注册、产品认证、ODI 境外投资备案和商标注册，官网 zhangyiming.cloud。</p></details>
+  <details class="home-faq-item" data-faq><summary class="home-faq-q">在菲律宾注册公司要多久？</summary><p class="home-faq-a">菲律宾 SEC 的 eSPARC 系统按提交信息自动分流：材料齐、符合条件的一日注册当天批；需要补充材料或评估的转标准注册，按常规周期审。关键是提交前按清单把材料一次备齐。<a class="home-faq-more" href="co-ph.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq><summary class="home-faq-q">印尼公司注册需要什么条件？</summary><p class="home-faq-a">外资在印尼注册 PT PMA，要看负面清单定外资比例、按 KBLI 定经营范围、满足注册资本下限要求，并通过 OSS 系统提交 NIB 营业执照申请。外资公司还要做实益所有人申报。<a class="home-faq-more" href="co-id.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq><summary class="home-faq-q">泰国公司注册要什么材料？</summary><p class="home-faq-a">泰国公司注册向 DBD 提交：公司名称预核、章程、股东和董事名单、注册资本证明、注册地址证明。外资持股低于 50% 或有外籍授权董事的，2026 年 8 月起还要交投资说明函和泰籍股东三个月银行对账单。<a class="home-faq-more" href="co-th.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq><summary class="home-faq-q">越南公司注册流程是什么？</summary><p class="home-faq-a">越南外资公司注册先拿投资登记证（IRC），再办企业登记证（ERC），之后做税务登记和银行开户。部分行业需要投资审批，经营范围按行业清单核对。<a class="home-faq-more" href="co-vn.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq><summary class="home-faq-q">马来西亚公司注册多少钱？</summary><p class="home-faq-a">马来西亚 Sdn Bhd 注册资本 1 令吉起，实际按业务需要定。费用主要是 SSM 登记费、秘书服务费和注册地址费，外资还要看行业准入和董事股东安排。<a class="home-faq-more" href="co-my.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">新加坡公司注册要什么？</summary><p class="home-faq-a">新加坡公司注册需要至少 1 名本地常驻董事、1 名股东、公司秘书和注册地址。外资可 100% 持股，注册通过 ACRA 线上办理，通常 1-2 个工作日批。<a class="home-faq-more" href="co-sg.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">菲律宾 FDA 认证要多久？</summary><p class="home-faq-a">周期取决于资料是否一次过和是否需要现场核查。LTO 先行、CPR 排队，补件每轮都会加时间。产品分类定错或本地持证方没定好，是常见的卡点。<a class="home-faq-more" href="cert-ph-fda.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">印尼 SNI 认证怎么办？</summary><p class="home-faq-a">印尼 SNI 认证要先看产品是否在强制清单内：在清单的必须认证才能销售。流程包括申请、样品测试、工厂审核和发证，部分产品还要做长期监督审核。<a class="home-faq-more" href="cert-id-sni.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">泰国 TISI 认证要多少？</summary><p class="home-faq-a">泰国 TISI 认证按产品类别和强制清单定，涉及样品测试和工厂审核。周期和费用看产品复杂度和是否需要工厂检查，强制清单产品须认证后才能进口和销售。<a class="home-faq-more" href="cert-th-tisi.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">马来西亚 SIRIM 认证怎么申请？</summary><p class="home-faq-a">马来西亚 SIRIM 认证由 SIRIM QAS 办理，涉及产品测试、工厂审核和证书维护。产品类别不同路径不同，电器、医疗器械等要按对应法规走。<a class="home-faq-more" href="cert-my-sirim.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">东南亚公司注册的外资比例怎么定？</summary><p class="home-faq-a">各国规则不同：菲律宾看 DTI 负面清单，普通行业外资可到 60%，清单内压到 40% 以下；泰国《外国人商业法》分三类清单，清单内一般卡 49%，要多数股权走 BOI 豁免；印尼按负面清单定 PT PMA 的外资上限。</p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">ODI 境外投资备案的三步是什么？</summary><p class="home-faq-a">发改委备案、商务部门《企业境外投资证书》、银行外汇登记。三步走完才能把钱合规汇出，顺序不能乱。备案材料要提前准备投资计划和境外公司章程。<a class="home-faq-more" href="odi.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">东南亚商标注册怎么办理？</summary><p class="home-faq-a">各国商标注册各有体系：菲律宾 IPOPHL、印尼 DJKI、泰国 DIP、马来 MyIPO、越南 IPVietnam、新加坡 IPOS。一般先做商标检索再提交申请，各国审查周期 6-18 个月不等。<a class="home-faq-more" href="ip.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">找代办和自己办有什么区别？</summary><p class="home-faq-a">自己办要摸清各国监管清单、文件格式和审批节奏，材料不合格要反复补件；代办有本地团队对接监管和窗口，按标准化流程交付，周期和材料一次说清，减少返工。<a class="home-faq-more" href="contact.html">查看详情 →</a></p></details>
+  <details class="home-faq-item" data-faq hidden><summary class="home-faq-q">产品认证和公司注册哪个先办？</summary><p class="home-faq-a">分情况：做本地销售的产品要先拿认证才能上架和清关，通常公司注册（或本地持证方）是认证的前置条件；跨境电商模式路径不同，要按产品和市场定顺序。<a class="home-faq-more" href="product-certification.html">查看详情 →</a></p></details>
+  </div>
+  <div class="home-faq-toggle-wrap">
+    <button type="button" class="home-faq-toggle" id="homeFaqToggle" aria-expanded="false" data-total="16">查看全部 16 个问题 ▾</button>
   </div>
 </section>
+<!--GEO_HOME_FAQ_END-->
+<script>
+(function(){
+  var btn=document.getElementById('homeFaqToggle');
+  if(!btn)return;
+  var hiddenItems=document.querySelectorAll('.home-faq-item[data-faq][hidden]');
+  var total=btn.getAttribute('data-total')||'';
+  btn.addEventListener('click',function(){
+    var open=btn.getAttribute('aria-expanded')==='true';
+    hiddenItems.forEach(function(el){ el.hidden=open; });
+    btn.setAttribute('aria-expanded', open?'false':'true');
+    btn.innerHTML = open ? ('查看全部 '+total+' 个问题 ▾') : '收起 ▴';
+  });
+})();
+</script>
 <!--GEO_HOME_FAQ_END-->
 
 
