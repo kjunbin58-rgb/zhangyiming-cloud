@@ -172,9 +172,34 @@ a:hover{color:var(--rj-green)}
       <h2>哪些产品躲不掉</h2>
       <p>走 MCMC 型式认证的通信设备基本都在范围：短距离设备（蓝牙、Wi-Fi、无线外设）、通信终端、数据网络设备、带无线模块的 IoT。测试基准是 ETSI EN 301 489 系列。判断很简单——翻证书引用的技术规范，出现 T022 就按新规走。</p>
       <h2>现在做四件事</h2>
-      <ul class="art-ul"><li>把在售、落在 T022 范围内的型号列表，型号要和证书、清关资料一字不差</li><li>逐份翻 EMC 报告，看有没有抗扰度数据（EN 61000-4 系列），只有发射数据的标出来</li><li>缺数据的先排测试，排期通常比评估更耗时间</li><li>未来 12 个月到期日拉成日历，范围内的按 PBC 提前报，别用老流程估工期</li></ul>
+      <table class="art-table"><caption>现在做四件事</caption><thead><tr><th scope="col">要点</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">把在售、落在 T022 范围内的型号列表</th><td>型号要和证书、清关资料一字不差</td></tr><tr><th scope="row">逐份翻 EMC 报告</th><td>看有没有抗扰度数据（EN 61000-4 系列），只有发射数据的标出来</td></tr><tr><th scope="row">缺数据的先排测试</th><td>排期通常比评估更耗时间</td></tr><tr><th scope="row">未来 12 个月到期日拉成日历</th><td>范围内的按 PBC 提前报，别用老流程估工期</td></tr></tbody></table>
       <p>这次改的不是测试项，是「续期」这个动作本身。等报错才发现流程换了，赔的是货期。</p>
       <div class="art-note">本文为行业信息整理，不构成合规结论；以 SIRIM QAS International 及 MCMC 现行公告为准。</div>
+      <div class="art-faq">
+        <h3>常见问题</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <p class="faq-q">变了什么</p>
+            <p class="faq-a">依据 MCMC MTSFB TC T022:2026《通信设备基线要求》，今年 5 月 5 日注册为技术规范，把标识、电气安全、电源、EMC 等横向要求从短距离设备规范里抽出来单独成文。SIRIM 10 月 13 日发公告 SQASI/CMCS/1/26/011 明确：T022 的 EMC 要求含发射和抗扰度两部分，抗扰度 11 月 5 日起全面执行。此前只评发射。</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">费用：300 变 800</p>
+            <p class="faq-a">发射评估费 300 马币不变，抗扰度单列：外部实验室的报告加收 500 马币，SIRIM 自己实验室的报告不收。走外部实验室，一份证书的 EMC 评估费就是 800 马币，新申请和 PBC 一个价。</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">存量证书：常规续期不适用</p>
+            <p class="faq-a">已在 EMC 范围内获证的产品，续期不能走常规流程，要提 PBC（比对并行认证）：发射部分原认证已评过，PBC 只评抗扰度一项，费用逻辑同新申请。原来只测发射的报告，在 PBC 里不够用。</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">哪些产品躲不掉</p>
+            <p class="faq-a">走 MCMC 型式认证的通信设备基本都在范围：短距离设备（蓝牙、Wi-Fi、无线外设）、通信终端、数据网络设备、带无线模块的 IoT。测试基准是 ETSI EN 301 489 系列。判断很简单——翻证书引用的技术规范，出现 T022 就按新规走。</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">现在做四件事</p>
+            <p class="faq-a">这次改的不是测试项，是「续期」这个动作本身。等报错才发现流程换了，赔的是货期。</p>
+          </div>
+        </div>
+      </div>
       <div class="art-src">官方信源：<a href="https://gma.caict.ac.cn/en/update/29/1507" target="_blank" rel="nofollow noopener">SIRIM QAS International 公告 SQASI/CMCS/1/26/011（2026-10-13，经中国信通院 GMA 平台转载原文）</a></div>
       <div class="art-rel"><h3>相关阅读</h3><ul><li><a href="news/ph-sec-esparc-dynamic-one-day.html">菲律宾SEC上线eSPARC Dynamic：新系统自动分流，符合条件公司注册一天批</a><time>2026-12-18</time></li><li><a href="news/ph-sec-electronic-notarization-jmc1.html">菲律宾SEC接受电子公证文件：注册和变更材料走eSPARC、eAMEND上传，10月19日起运行</a><time>2026-12-18</time></li><li><a href="news/th-dbd-order-2569-nominee-documents.html">泰国DBD反代持新规8月生效：外资低于50%的公司注册要交投资说明函和泰籍股东对账单</a><time>2026-12-18</time></li></ul></div>
       <style>
@@ -193,6 +218,12 @@ a:hover{color:var(--rj-green)}
 .faq-item:last-child{border-bottom:none}
 .faq-q{margin:0 0 8px;font-weight:600;color:var(--text-title);font-size:15.5px;line-height:1.6}
 .faq-a{margin:0;color:var(--text-main);font-size:15px;line-height:1.75}
+.art-table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:14.5px;line-height:1.7}
+.art-table caption{text-align:left;font-weight:700;color:var(--text-title);padding:0 0 8px}
+.art-table thead th{background:#f3f7fd;color:var(--text-title);text-align:left;font-weight:700;padding:10px 14px;border:1px solid var(--border-main)}
+.art-table tbody th{width:30%;text-align:left;font-weight:600;color:var(--text-title);background:#fafcff;padding:10px 14px;border:1px solid var(--border-main);vertical-align:top}
+.art-table tbody td{padding:10px 14px;border:1px solid var(--border-main);color:var(--text-main);vertical-align:top}
+@media (max-width:640px){.art-table tbody th{width:36%;font-size:13.5px}.art-table thead th,.art-table tbody td,.art-table tbody th{padding:8px 10px}}
 </style>
       <div class="art-nav">
         <a href="news.html">← 返回资讯列表</a>

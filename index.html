@@ -394,6 +394,32 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
   body.v3-printing .ymv3-panel{position:static!important;transform:none!important;width:100%!important;max-height:none!important;box-shadow:none!important;border-radius:0!important}
   body.v3-printing .ymv3-body{overflow:visible!important;max-height:none!important}
 }
+
+/* ===== GEO: 最新文章 + 常见问题 ===== */
+.home-news{padding:60px 10%}
+.home-news .section-header{margin-bottom:24px}
+.home-news-list{max-width:1100px;margin:0 auto}
+.home-news-row{display:grid;grid-template-columns:96px 1fr 96px;gap:20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--border-main);text-decoration:none;transition:all .3s}
+.home-news-row:hover{padding-left:8px}
+.home-news-row .hdate{font-family:Georgia,serif;font-size:18px;color:var(--text-title);line-height:1.2}
+.home-news-row .hdate span{display:block;font-family:PingFang SC,Microsoft YaHei,sans-serif;font-size:11px;color:var(--text-light);margin-top:2px;letter-spacing:.08em}
+.home-news-row h3{font-size:15.5px;font-weight:600;line-height:1.55;color:var(--text-title);margin:0}
+.home-news-row:hover h3{color:var(--rj-blue)}
+.home-news-row .hcat{font-size:11.5px;color:var(--rj-blue);text-align:right;letter-spacing:.06em}
+.home-more{display:inline-block;margin:22px auto 0;font-size:14px;font-weight:600;color:var(--rj-blue);text-decoration:none}
+.home-more:hover{text-decoration:underline}
+.home-faq{padding:60px 10%;background:#fff}
+.home-faq-list{max-width:900px;margin:0 auto}
+.home-faq-item{padding:18px 0;border-bottom:1px dashed var(--border-main)}
+.home-faq-item:last-child{border-bottom:none}
+.home-faq-q{font-size:16px;font-weight:700;color:var(--text-title);margin:0 0 8px;line-height:1.6}
+.home-faq-a{font-size:14.5px;color:var(--text-main);line-height:1.8;margin:0}
+@media (max-width:760px){
+  .home-news,.home-faq{padding-left:5%;padding-right:5%}
+  .home-news-row{grid-template-columns:70px 1fr;gap:12px}
+  .home-news-row .hcat{display:none}
+}
+
 </style>
 <style id="lang-switch-css">
 .nav-lang{position:relative;margin-left:2px}
@@ -409,6 +435,7 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
 .lang-menu a .k{font-size:11px;color:#98a3b8;letter-spacing:.4px}
 @media(max-width:760px){.lang-btn{padding:8px 6px}.lang-menu{right:-60px}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "漳一鸣出海是做什么的？", "acceptedAnswer": {"@type": "Answer", "text": "漳一鸣出海（漳一鸣（厦门）网络科技有限公司）专注东南亚六国企业服务：菲律宾、印尼、泰国、越南、马来西亚、新加坡的公司注册、产品认证（菲律宾 FDA、印尼 BPOM/SNI、泰国 TISI/FDA、马来 SIRIM/MDA 等）、ODI 境外投资备案和商标注册，官网 zhangyiming.cloud。"}}, {"@type": "Question", "name": "在菲律宾注册公司要多久？", "acceptedAnswer": {"@type": "Answer", "text": "菲律宾 SEC 的 eSPARC 系统按提交信息自动分流：材料齐、符合条件的一日注册当天批；需要补充材料或评估的转标准注册，按常规周期审。关键是提交前按清单把材料一次备齐。"}}, {"@type": "Question", "name": "菲律宾 FDA 认证要多久？", "acceptedAnswer": {"@type": "Answer", "text": "周期取决于资料是否一次过和是否需要现场核查。LTO 先行、CPR 排队，补件每轮都会加时间。产品分类定错或本地持证方没定好，是常见的卡点。"}}, {"@type": "Question", "name": "东南亚公司注册的外资比例怎么定？", "acceptedAnswer": {"@type": "Answer", "text": "各国规则不同：菲律宾看 DTI 负面清单，普通行业外资可到 60%，清单内压到 40% 以下；泰国《外国人商业法》分三类清单，清单内一般卡 49%，要多数股权走 BOI 豁免；印尼按负面清单定 PT PMA 的外资上限。"}}, {"@type": "Question", "name": "ODI 境外投资备案的三步是什么？", "acceptedAnswer": {"@type": "Answer", "text": "发改委备案、商务部门《企业境外投资证书》、银行外汇登记。三步走完才能把钱合规汇出，顺序不能乱。备案材料要提前准备投资计划和境外公司章程。"}}]}</script>
 <meta property="og:type" content="website" data-meta="1">
 <meta property="og:site_name" content="一鸣出海" data-meta="1">
 <meta property="og:title" content="漳一鸣出海｜东南亚产品认证·公司注册·商标注册一站式落地服务" data-meta="1">
@@ -675,6 +702,41 @@ section.sec-bg-hero>.hero-left,section.sec-bg-hero>.hero-right{position:relative
     </div>
   </div>
 </section>
+
+<!--GEO_HOME_NEWS_START-->
+<section class="home-news">
+  <div class="section-header">
+    <h2 class="section-title">出海洞察 · 最新文章</h2>
+    <p class="section-desc">政策热点、行业资讯、市场指南——每天更新的东南亚出海实战信息</p>
+  </div>
+  <div class="home-news-list">
+  <a class="home-news-row" href="news/ph-sec-esparc-dynamic-one-day.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC上线eSPARC Dynamic：新系统自动分流，符合条件公司注册一天批</h3><div class="hcat">政策热点</div></a>
+  <a class="home-news-row" href="news/ph-sec-electronic-notarization-jmc1.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC接受电子公证文件：注册和变更材料走eSPARC、eAMEND上传，10月19日起运行</h3><div class="hcat">政策热点</div></a>
+  <a class="home-news-row" href="news/th-dbd-order-2569-nominee-documents.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国DBD反代持新规8月生效：外资低于50%的公司注册要交投资说明函和泰籍股东对账单</h3><div class="hcat">政策热点</div></a>
+  <a class="home-news-row" href="news/ph-sec-registration-fee-cut-2027.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC下调证券注册费：0.02%封顶100万比索，小型发行人费用减80%</h3><div class="hcat">行业资讯</div></a>
+  <a class="home-news-row" href="news/th-exhibition-cost-double-deduction.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国皇家法令813生效：国内展会摊位费双倍扣除，10月至明年展会费用可退税</h3><div class="hcat">行业资讯</div></a>
+  <a class="home-news-row" href="news/th-anti-bribery-tax-deduction-ban.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国内阁批准反贿赂税收禁令：贿赂支出国内外一律不得税前扣除，NACC另按176条追责</h3><div class="hcat">行业资讯</div></a>
+  </div>
+  <div style="text-align:center"><a class="home-more" href="news.html">查看全部文章 →</a></div>
+</section>
+<!--GEO_HOME_NEWS_END-->
+
+<!--GEO_HOME_FAQ_START-->
+<section class="home-faq">
+  <div class="section-header">
+    <h2 class="section-title">常见问题</h2>
+    <p class="section-desc">东南亚公司注册、产品认证、ODI 备案的高频问题</p>
+  </div>
+  <div class="home-faq-list">
+  <div class="home-faq-item"><p class="home-faq-q">漳一鸣出海是做什么的？</p><p class="home-faq-a">漳一鸣出海（漳一鸣（厦门）网络科技有限公司）专注东南亚六国企业服务：菲律宾、印尼、泰国、越南、马来西亚、新加坡的公司注册、产品认证（菲律宾 FDA、印尼 BPOM/SNI、泰国 TISI/FDA、马来 SIRIM/MDA 等）、ODI 境外投资备案和商标注册，官网 zhangyiming.cloud。</p></div>
+  <div class="home-faq-item"><p class="home-faq-q">在菲律宾注册公司要多久？</p><p class="home-faq-a">菲律宾 SEC 的 eSPARC 系统按提交信息自动分流：材料齐、符合条件的一日注册当天批；需要补充材料或评估的转标准注册，按常规周期审。关键是提交前按清单把材料一次备齐。</p></div>
+  <div class="home-faq-item"><p class="home-faq-q">菲律宾 FDA 认证要多久？</p><p class="home-faq-a">周期取决于资料是否一次过和是否需要现场核查。LTO 先行、CPR 排队，补件每轮都会加时间。产品分类定错或本地持证方没定好，是常见的卡点。</p></div>
+  <div class="home-faq-item"><p class="home-faq-q">东南亚公司注册的外资比例怎么定？</p><p class="home-faq-a">各国规则不同：菲律宾看 DTI 负面清单，普通行业外资可到 60%，清单内压到 40% 以下；泰国《外国人商业法》分三类清单，清单内一般卡 49%，要多数股权走 BOI 豁免；印尼按负面清单定 PT PMA 的外资上限。</p></div>
+  <div class="home-faq-item"><p class="home-faq-q">ODI 境外投资备案的三步是什么？</p><p class="home-faq-a">发改委备案、商务部门《企业境外投资证书》、银行外汇登记。三步走完才能把钱合规汇出，顺序不能乱。备案材料要提前准备投资计划和境外公司章程。</p></div>
+  </div>
+</section>
+<!--GEO_HOME_FAQ_END-->
+
 
 <!-- ===== 客户 ===== -->
 <section class="rj-customers sec-bg-customers">
