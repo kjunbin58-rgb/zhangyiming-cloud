@@ -412,6 +412,10 @@ a.hotspot{display:block;text-decoration:none}
 .home-news-row .hcat{font-size:11.5px;color:var(--rj-blue);text-align:right;letter-spacing:.06em}
 .home-more{display:inline-block;margin:22px auto 0;font-size:14px;font-weight:600;color:var(--rj-blue);text-decoration:none}
 .home-more:hover{text-decoration:underline}
+.home-news-row[hidden]{display:none}
+.home-news-toggle-wrap{text-align:center;margin-top:18px}
+.home-news-toggle{background:#f3f7fd;border:1px solid rgba(10,105,218,.25);color:var(--rj-blue);font-size:14px;font-weight:600;padding:10px 26px;border-radius:22px;cursor:pointer;transition:all .2s}
+.home-news-toggle:hover{background:var(--rj-blue);color:#fff;border-color:var(--rj-blue)}
 .home-faq{padding:48px 10%;background:#fff}
 .home-faq-list{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
 .home-faq-item{padding:12px 0;border-bottom:1px dashed var(--border-main);break-inside:avoid}
@@ -724,15 +728,32 @@ a.hotspot{display:block;text-decoration:none}
     <p class="section-desc">政策热点、行业资讯、市场指南——每天更新的东南亚出海实战信息</p>
   </div>
   <div class="home-news-list">
-  <a class="home-news-row" href="news/ph-sec-esparc-dynamic-one-day.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC上线eSPARC Dynamic：新系统自动分流，符合条件公司注册一天批</h3><div class="hcat">政策热点</div></a>
-  <a class="home-news-row" href="news/ph-sec-electronic-notarization-jmc1.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC接受电子公证文件：注册和变更材料走eSPARC、eAMEND上传，10月19日起运行</h3><div class="hcat">政策热点</div></a>
-  <a class="home-news-row" href="news/th-dbd-order-2569-nominee-documents.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国DBD反代持新规8月生效：外资低于50%的公司注册要交投资说明函和泰籍股东对账单</h3><div class="hcat">政策热点</div></a>
-  <a class="home-news-row" href="news/ph-sec-registration-fee-cut-2027.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC下调证券注册费：0.02%封顶100万比索，小型发行人费用减80%</h3><div class="hcat">行业资讯</div></a>
-  <a class="home-news-row" href="news/th-exhibition-cost-double-deduction.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国皇家法令813生效：国内展会摊位费双倍扣除，10月至明年展会费用可退税</h3><div class="hcat">行业资讯</div></a>
-  <a class="home-news-row" href="news/th-anti-bribery-tax-deduction-ban.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国内阁批准反贿赂税收禁令：贿赂支出国内外一律不得税前扣除，NACC另按176条追责</h3><div class="hcat">行业资讯</div></a>
+  <a class="home-news-row" data-news href="news/ph-sec-esparc-dynamic-one-day.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC上线eSPARC Dynamic：新系统自动分流，符合条件公司注册一天批</h3><div class="hcat">政策热点</div></a>
+  <a class="home-news-row" data-news href="news/ph-sec-electronic-notarization-jmc1.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC接受电子公证文件：注册和变更材料走eSPARC、eAMEND上传，10月19日起运行</h3><div class="hcat">政策热点</div></a>
+  <a class="home-news-row" data-news href="news/th-dbd-order-2569-nominee-documents.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国DBD反代持新规8月生效：外资低于50%的公司注册要交投资说明函和泰籍股东对账单</h3><div class="hcat">政策热点</div></a>
+  <a class="home-news-row" data-news hidden href="news/ph-sec-registration-fee-cut-2027.html"><div class="hdate">18<span>2026.12</span></div><h3>菲律宾SEC下调证券注册费：0.02%封顶100万比索，小型发行人费用减80%</h3><div class="hcat">行业资讯</div></a>
+  <a class="home-news-row" data-news hidden href="news/th-exhibition-cost-double-deduction.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国皇家法令813生效：国内展会摊位费双倍扣除，10月至明年展会费用可退税</h3><div class="hcat">行业资讯</div></a>
+  <a class="home-news-row" data-news hidden href="news/th-anti-bribery-tax-deduction-ban.html"><div class="hdate">18<span>2026.12</span></div><h3>泰国内阁批准反贿赂税收禁令：贿赂支出国内外一律不得税前扣除，NACC另按176条追责</h3><div class="hcat">行业资讯</div></a>
+  </div>
+  <div class="home-news-toggle-wrap">
+    <button type="button" class="home-news-toggle" id="homeNewsToggle" aria-expanded="false" data-total="6">展开更多 6 篇文章 ▾</button>
   </div>
   <div style="text-align:center"><a class="home-more" href="news.html">查看全部文章 →</a></div>
 </section>
+<script>
+(function(){
+  var btn=document.getElementById('homeNewsToggle');
+  if(!btn)return;
+  var hiddenRows=document.querySelectorAll('.home-news-row[data-news][hidden]');
+  var total=btn.getAttribute('data-total')||'';
+  btn.addEventListener('click',function(){
+    var open=btn.getAttribute('aria-expanded')==='true';
+    hiddenRows.forEach(function(el){ el.hidden=open; });
+    btn.setAttribute('aria-expanded', open?'false':'true');
+    btn.innerHTML = open ? ('展开更多 '+total+' 篇文章 ▾') : '收起 ▴';
+  });
+})();
+</script>
 <!--GEO_HOME_NEWS_END-->
 
 <!--GEO_HOME_FAQ_START-->
