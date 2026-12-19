@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 595 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 605 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [马来西亚公司年审自查：审计豁免按三年测试，零收入不等于休眠](https://zhangyiming.cloud/news/my-sdn-bhd-audit-guide-1219.html)
+- [印尼进口单证实操：CEISA 4.0三件套缺一不可，MITA可次月底补交](https://zhangyiming.cloud/news/id-import-declaration-docs-guide-1219.html)
+- [越南原产地标注自查指南：384号议定2027年1月1日生效，简单加工不算](https://zhangyiming.cloud/news/vn-origin-labelling-guide-1219.html)
+- [菲律宾公司年报宽限12月31日截止：逾期按月罚则恢复，申报义务没暂停](https://zhangyiming.cloud/news/ph-sec-annual-report-relief-1219.html)
+- [菲律宾苏比克机场25年特许经营权落地：约70亿比索改造航空货运枢纽](https://zhangyiming.cloud/news/ph-subic-airport-cerberus-1219.html)
+- [印尼OJK新规12月18日发布：问题银行整改期从一年放宽到两年](https://zhangyiming.cloud/news/id-ojk-bank-recovery-1219.html)
+- [泰国内阁批准数据中心监管新规：DC-OSS一站式审批，按用电规模分七级](https://zhangyiming.cloud/news/th-datacenter-dcoss-1219.html)
+- [越南海关原产地核查新规12月15日生效：通关后仍可复核，重点盯拆单和转运](https://zhangyiming.cloud/news/vn-customs-origin-check-1219.html)
+- [印尼CEISA 4.0今起强制：进口申报不传发票、装箱单和提单，系统不给申报日期](https://zhangyiming.cloud/news/id-ceisa-40-documents-1219.html)
+- [菲律宾BIR新规：电子发票强制令延期四个月，2027年4月30日截止](https://zhangyiming.cloud/news/ph-bir-einvoice-postpone-1219.html)
 - [ODI备案怎么办：发改委、商务部、外汇登记三步走完再出境](https://zhangyiming.cloud/news/odi-filing-three-steps-1218.html)
 - [泰国FDA认证流程：先定本地进口商，再按产品分类送样](https://zhangyiming.cloud/news/th-fda-certification-flow-1218.html)
 - [菲律宾公司注册流程：名称预核、SEC、BIR、市长许可六步别跳](https://zhangyiming.cloud/news/ph-company-registration-flow-1218.html)
@@ -676,4 +686,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-18
+最后更新：2026-12-19
