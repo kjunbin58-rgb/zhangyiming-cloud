@@ -76,8 +76,28 @@
 
 ## 资讯文章
 
-- 共 605 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 625 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [泰国BOI 11/2569号公告：2027年起生产类项目投资额门槛2000万泰铢起](https://zhangyiming.cloud/news/th-boi-investment-threshold-1221.html)
+- [菲律宾公司注册流程与材料：SEC核名1-3天、审核5-15天，后续BIR税务与社保同步办](https://zhangyiming.cloud/news/ph-registration-process-guide-1221.html)
+- [越南注册被驳回怎么办：近七成因资质不符、材料瑕疵、流程违规，15个工作日内补正](https://zhangyiming.cloud/news/vn-rejection-handling-guide-1221.html)
+- [东南亚六国注册没有通用方案：菲SEC、印尼PT PMA、泰49%上限、越双证、马来SSM](https://zhangyiming.cloud/news/sea-six-country-registration-1221.html)
+- [深圳发布APEC五国劳动用工合规指南：越泰印尼马新分册覆盖招聘到解雇](https://zhangyiming.cloud/news/sz-apec-labor-guide-1221.html)
+- [泰国拟把网安监管扩到家用摄像头、智能电视：进口销售须先过NBTC认证](https://zhangyiming.cloud/news/th-cybersecurity-consumer-devices-1221.html)
+- [泰国内阁批准2028-2031中期财政框架：赤字压到GDP 3%以下，暂不上调增值税](https://zhangyiming.cloud/news/th-mtff-fiscal-1221.html)
+- [泰国内阁批准游客费450铢：缴一次30天内多次进出，航空渠道180天后开征](https://zhangyiming.cloud/news/th-tourist-fee-450-1221.html)
+- [马来西亚网安威胁升至警戒级：电子支付单笔限1万令吉，12月24日生效](https://zhangyiming.cloud/news/my-cyber-alert-e-payment-1221.html)
+- [印尼电力碳交易细则落地：12月31日前须报排放监测计划，配额明年核定](https://zhangyiming.cloud/news/id-carbon-trading-power-1221.html)
+- [泰国100%外资控股两条路：BOI促进与FBL许可，IBAS核验上线后代持难混](https://zhangyiming.cloud/news/th-boi-fbl-guide-1220.html)
+- [马来西亚公司年审逾期怎么罚：30天内300林吉特，超180天强制注销](https://zhangyiming.cloud/news/my-annual-return-penalty-guide-1220.html)
+- [越南外资公司注册两种顺序：项目已定先办IRC，主体先行12个月内补办](https://zhangyiming.cloud/news/vn-irc-erc-order-guide-1220.html)
+- [菲律宾公司注册四类主体怎么选：内资、外资控股、100%外资与代表处](https://zhangyiming.cloud/news/ph-company-types-guide-1220.html)
+- [泰国央行评估放宽外资银行牌照：12月18日澄清暂不放行新牌照](https://zhangyiming.cloud/news/th-foreign-bank-1220.html)
+- [印尼IDX给84家公司9个月宽限期：自由流通股15%新规2027年3月大限](https://zhangyiming.cloud/news/id-idx-free-float-1220.html)
+- [越南前11个月注册外资581.1亿美元增72.5%，出口逼近5650亿美元](https://zhangyiming.cloud/news/vn-fdi-export-data-1220.html)
+- [泰国内阁批准金属废料50%出口税：铁钢铜铝一年为期，不锈钢除外](https://zhangyiming.cloud/news/th-metal-scrap-duty-1220.html)
+- [越南441号法令12月14日生效：向个人采购满500万越盾须非现金支付](https://zhangyiming.cloud/news/vn-income-tax-law-441-1220.html)
+- [印尼商品交易所12月18日定规：运营方实缴资本1万亿盾，2027年初上线](https://zhangyiming.cloud/news/id-commodity-exchange-1220.html)
 - [马来西亚公司年审自查：审计豁免按三年测试，零收入不等于休眠](https://zhangyiming.cloud/news/my-sdn-bhd-audit-guide-1219.html)
 - [印尼进口单证实操：CEISA 4.0三件套缺一不可，MITA可次月底补交](https://zhangyiming.cloud/news/id-import-declaration-docs-guide-1219.html)
 - [越南原产地标注自查指南：384号议定2027年1月1日生效，简单加工不算](https://zhangyiming.cloud/news/vn-origin-labelling-guide-1219.html)
@@ -686,4 +706,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-19
+最后更新：2026-12-21
