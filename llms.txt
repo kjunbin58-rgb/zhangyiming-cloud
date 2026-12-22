@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 625 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 635 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [马来西亚MSME减税自查：2027年两档14%、16%，外资持股20%红线与资格三条件](https://zhangyiming.cloud/news/my-msme-tax-selfcheck-guide-1222.html)
+- [泰国公司注册前置三件事：ODI备案、私营有限责任公司形式、负面清单外200万泰铢资本](https://zhangyiming.cloud/news/th-company-registration-odi-guide-1222.html)
+- [TikTok Shop泰马站法人证件新规：12月15日起企业卖家须交法定代表人身份证件](https://zhangyiming.cloud/news/tiktok-shop-legal-rep-guide-1222.html)
+- [印尼煤炭出口商资质怎么续：2026年6月前到期的自动延三年，2027年起走国有出口企业系统](https://zhangyiming.cloud/news/id-coal-export-license-guide-1222.html)
+- [菲律宾央行加息至5.75%，比索承压；研究取消1万比索小额免税门槛需国会立法](https://zhangyiming.cloud/news/ph-bsp-rate-hike-1222.html)
+- [马来西亚MDA启用MDACAS线上系统：药械组合组件申请不再收纸质件，审评90或180个工作日](https://zhangyiming.cloud/news/my-mdacas-system-1222.html)
+- [印尼TikTok明年起对创作者预扣0.5%所得税：年收入5亿盾以下豁免](https://zhangyiming.cloud/news/id-tiktok-creator-tax-1222.html)
+- [印尼清真认证PP 40/2026：小微企业食品饮料与A类医疗器械强制推迟到2028年10月](https://zhangyiming.cloud/news/id-halal-pp40-2026-1222.html)
+- [马来西亚2026年财政法案：2027年起MSME企业所得税两档下调至14%、16%](https://zhangyiming.cloud/news/my-finance-bill-2027-1222.html)
+- [泰国BOI定调2027投资新规：税收优惠与本地化采购、雇佣泰工挂钩](https://zhangyiming.cloud/news/th-boi-2027-local-content-1222.html)
 - [泰国BOI 11/2569号公告：2027年起生产类项目投资额门槛2000万泰铢起](https://zhangyiming.cloud/news/th-boi-investment-threshold-1221.html)
 - [菲律宾公司注册流程与材料：SEC核名1-3天、审核5-15天，后续BIR税务与社保同步办](https://zhangyiming.cloud/news/ph-registration-process-guide-1221.html)
 - [越南注册被驳回怎么办：近七成因资质不符、材料瑕疵、流程违规，15个工作日内补正](https://zhangyiming.cloud/news/vn-rejection-handling-guide-1221.html)
@@ -706,4 +716,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-21
+最后更新：2026-12-22
