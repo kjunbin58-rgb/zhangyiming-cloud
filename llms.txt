@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 635 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 645 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [越南劳动法典等五法修正2027年3月生效：劳务派遣改保证金制，7月27日全薪假](https://zhangyiming.cloud/news/vn-labor-code-amendment-1223.html)
+- [泰国FBC范围收窄自查：IEAT园区内维修、安装、培训、合约代工不再覆盖](https://zhangyiming.cloud/news/th-fbc-scope-1223.html)
+- [泰国员工福利基金2027年开征自查：10人以上事业，劳雇各提0.25%](https://zhangyiming.cloud/news/th-welfare-fund-1223.html)
+- [菲律宾电子发票12月31日强制合规自查：PTI许可证、EIS认证与JSON格式三关](https://zhangyiming.cloud/news/ph-bir-einvoice-1223.html)
+- [马来西亚拟立法监管海外电商平台：未设代表处的平台也要纳入监管](https://zhangyiming.cloud/news/my-ecommerce-bill-1223.html)
+- [泰国内阁批准数据中心新规：七级分类加一站式审批，89个项目排队等批](https://zhangyiming.cloud/news/th-datacenter-rules-1223.html)
+- [印尼BPOM新收费表：进口注册费大涨，境外工厂检查单项5000万盾](https://zhangyiming.cloud/news/id-bpom-pp15-fees-1223.html)
+- [印尼报关新规已生效：进口报单提交时须交齐补充文件，绿色通道不再事后补件](https://zhangyiming.cloud/news/id-pmk81-customs-1223.html)
+- [泰国把先买后付纳入监管：综合年化费率上限28%，2027年起持牌经营](https://zhangyiming.cloud/news/th-bnpl-regulation-1223.html)
+- [菲律宾SEC上线eSPARC Dynamic：公司注册自动分流，一日注册通道开放](https://zhangyiming.cloud/news/ph-sec-esparc-dynamic-1223.html)
 - [马来西亚MSME减税自查：2027年两档14%、16%，外资持股20%红线与资格三条件](https://zhangyiming.cloud/news/my-msme-tax-selfcheck-guide-1222.html)
 - [泰国公司注册前置三件事：ODI备案、私营有限责任公司形式、负面清单外200万泰铢资本](https://zhangyiming.cloud/news/th-company-registration-odi-guide-1222.html)
 - [TikTok Shop泰马站法人证件新规：12月15日起企业卖家须交法定代表人身份证件](https://zhangyiming.cloud/news/tiktok-shop-legal-rep-guide-1222.html)
@@ -716,4 +726,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-22
+最后更新：2026-12-23
