@@ -76,8 +76,18 @@
 
 ## 资讯文章
 
-- 共 645 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 655 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [印尼榴莲对华出口议定书落地：注册果园加包装检疫资质，每批附检疫证](https://zhangyiming.cloud/news/id-durian-export-china-1224.html)
+- [越南外资公司注册双路线：IRC先或公司先，12个月内补齐IRC](https://zhangyiming.cloud/news/vn-irc-erc-dual-route-1224.html)
+- [泰国商标快速通道缩至6个月：电子申请、两类20项、文件齐全三条件](https://zhangyiming.cloud/news/th-trademark-fast-track-1224.html)
+- [菲律宾微型纳税人税务赦免延至2027年6月30日：每份申请5000比索](https://zhangyiming.cloud/news/ph-msme-tax-amnesty-1224.html)
+- [马来西亚网安威胁升至警戒级：电子支付单笔限1万令吉，12月24日生效](https://zhangyiming.cloud/news/my-cybersecurity-payment-cap-1224.html)
+- [TikTok Shop公布跨境卖家AHR考核政策：扣分90天重置，降至0永久撤销电商权限](https://zhangyiming.cloud/news/tiktok-shop-ahr-policy-1224.html)
+- [越南明确半导体与电子五大引资规划：芯片设计、封测、元器件与设备材料优先](https://zhangyiming.cloud/news/vn-semiconductor-plan-1224.html)
+- [泰国内阁批准金属废料50%出口税：废钢废铜废铝征1年，公报刊登90日后生效](https://zhangyiming.cloud/news/th-scrap-metal-export-tax-1224.html)
+- [越南1000家先锋企业计划细则出台：上限70%成本支持，优先企业可至80%](https://zhangyiming.cloud/news/vn-pioneer-enterprise-1224.html)
+- [菲律宾电子发票强制合规延至2027年4月30日：5月1日起开票，年末审计同步暂停](https://zhangyiming.cloud/news/ph-bir-einvoice-extension-1224.html)
 - [越南劳动法典等五法修正2027年3月生效：劳务派遣改保证金制，7月27日全薪假](https://zhangyiming.cloud/news/vn-labor-code-amendment-1223.html)
 - [泰国FBC范围收窄自查：IEAT园区内维修、安装、培训、合约代工不再覆盖](https://zhangyiming.cloud/news/th-fbc-scope-1223.html)
 - [泰国员工福利基金2027年开征自查：10人以上事业，劳雇各提0.25%](https://zhangyiming.cloud/news/th-welfare-fund-1223.html)
@@ -726,4 +736,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-23
+最后更新：2026-12-24
