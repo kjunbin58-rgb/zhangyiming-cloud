@@ -76,8 +76,17 @@
 
 ## 资讯文章
 
-- 共 655 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 664 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [越南商业执照怎么判断：纯进出口与B2B批发免办，零售电商须向省工贸厅申办](https://zhangyiming.cloud/news/vn-business-license-guide-1225.html)
+- [马来西亚采购订单免印花税：11月29日即时生效，2026年已缴税款可走e-Duti Setem退税](https://zhangyiming.cloud/news/my-stamp-duty-refund-1225.html)
+- [菲律宾BIR年末审计暂停细则：12月16日至1月15日，六类例外照查，评估通知照发](https://zhangyiming.cloud/news/ph-bir-audit-suspension-guide-1225.html)
+- [越南前11个月外资到位268亿美元同比增13.6%：制造业吸金超八成](https://zhangyiming.cloud/news/vn-fdi-disbursement-1225.html)
+- [印尼-加拿大全面经济伙伴关系协定生效：加拿大开放90.55%税目，6573个税目享0%关税](https://zhangyiming.cloud/news/id-canada-cepa-1225.html)
+- [泰国电子垃圾整治升级为反洗钱案：海关100%查验，105/106类工厂新批暂缓](https://zhangyiming.cloud/news/th-ewaste-aml-1225.html)
+- [马来西亚2026财年案：海外电商平台2027年起须注册税务号，销售额低于300万令吉豁免电子发票](https://zhangyiming.cloud/news/my-ecommerce-platform-tin-1225.html)
+- [越南再砍62个条件经营领域：第24/2026/QH16号法律2027年3月1日生效](https://zhangyiming.cloud/news/vn-conditional-sectors-1225.html)
+- [泰国内阁批准450泰铢旅游入境费：公报刊登180日后生效，陆路口岸晚一年](https://zhangyiming.cloud/news/th-tourist-entry-fee-1225.html)
 - [印尼榴莲对华出口议定书落地：注册果园加包装检疫资质，每批附检疫证](https://zhangyiming.cloud/news/id-durian-export-china-1224.html)
 - [越南外资公司注册双路线：IRC先或公司先，12个月内补齐IRC](https://zhangyiming.cloud/news/vn-irc-erc-dual-route-1224.html)
 - [泰国商标快速通道缩至6个月：电子申请、两类20项、文件齐全三条件](https://zhangyiming.cloud/news/th-trademark-fast-track-1224.html)
@@ -736,4 +745,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-24
+最后更新：2026-12-25
