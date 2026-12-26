@@ -76,8 +76,15 @@
 
 ## 资讯文章
 
-- 共 664 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 671 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [TikTok Shop东南亚三站12月15日起收紧企业卖家核验：须交法定代表人证件](https://zhangyiming.cloud/news/tiktok-shop-sea-kyc-1226.html)
+- [泰国海关拟重修本地含量40%算法：剔除利润水电管理费，进口原料须税号改变](https://zhangyiming.cloud/news/th-local-content-rule-1226.html)
+- [菲律宾强化eDST系统注册：现有纳税人12月31日前登记，新主体90天内办](https://zhangyiming.cloud/news/ph-edst-enrollment-1226.html)
+- [越南工贸部出台3261号决定：2030年前培训5000家次，育10家千万美元出口企业](https://zhangyiming.cloud/news/vn-crossborder-ecommerce-plan-1226.html)
+- [东盟11国签署DEFA数字经济框架协议：2027年生效，九大领域规则互认](https://zhangyiming.cloud/news/asean-defa-1226.html)
+- [泰国内阁原则批准行贿支出不得税前扣除：公报刊登次日生效，对接OECD](https://zhangyiming.cloud/news/th-bribery-tax-deduction-1226.html)
+- [菲律宾BIR延长12月印花税申报至2027年1月8日：2000表与2000-OT表免罚](https://zhangyiming.cloud/news/ph-bir-dst-deadline-1226.html)
 - [越南商业执照怎么判断：纯进出口与B2B批发免办，零售电商须向省工贸厅申办](https://zhangyiming.cloud/news/vn-business-license-guide-1225.html)
 - [马来西亚采购订单免印花税：11月29日即时生效，2026年已缴税款可走e-Duti Setem退税](https://zhangyiming.cloud/news/my-stamp-duty-refund-1225.html)
 - [菲律宾BIR年末审计暂停细则：12月16日至1月15日，六类例外照查，评估通知照发](https://zhangyiming.cloud/news/ph-bir-audit-suspension-guide-1225.html)
@@ -745,4 +752,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-25
+最后更新：2026-12-26
