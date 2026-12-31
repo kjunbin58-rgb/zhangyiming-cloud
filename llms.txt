@@ -76,8 +76,27 @@
 
 ## 资讯文章
 
-- 共 696 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 715 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [欧盟零毁林法规（EUDR）12月30日起适用大型泰企：泰国称约90%输欧橡胶符合标准](https://zhangyiming.cloud/news/th-eudr-rubber-1231.html)
+- [越南12月31日截止：电商卖家、直播与联盟营销账号须与VNeID实名绑定，银行业延至2027年6月30日](https://zhangyiming.cloud/news/vn-vneid-bind-deadline-1231.html)
+- [菲律宾SEC下调公开发行注册费：改为0.02%并设100万比索上限，2027年1月1日起三年](https://zhangyiming.cloud/news/ph-sec-fee-cap-1231.html)
+- [泰国-EFTA自贸协定2027年1月1日实施：EFTA对约90%泰国产品免关税，泰方优惠覆盖83.59%税目](https://zhangyiming.cloud/news/th-efta-fta-2027-1231.html)
+- [菲律宾BPS拟强制认证充电器与线缆：USB充电器、Type-C、AC-DC适配器等6类，评议到2027年1月23日](https://zhangyiming.cloud/news/ph-bps-charger-rules-1230.html)
+- [菲律宾BPS拟把个人护理及家居电器、救生设备纳入强制认证：评议到2027年1月23日](https://zhangyiming.cloud/news/ph-bps-appliance-rules-1230.html)
+- [马来西亚外资持股超20%不算中小企业：Sdn Bhd仍按24%缴税，2027新税率用不上](https://zhangyiming.cloud/news/my-foreign-sme-24pct-1230.html)
+- [泰国FDA拟把UDI与官方二维码写进医疗器械标签规则：意见征集至2027年1月12日](https://zhangyiming.cloud/news/th-fda-device-udi-1230.html)
+- [泰国FDA新版含咖啡因饮料配料公告：9种成分每件限量不变，低于100毫升的凝胶饮料不适用](https://zhangyiming.cloud/news/th-fda-caffeine-drink-1230.html)
+- [泰国商务部预测2027年出口增速回落至6%至8%：2026年预计22.2%，11月单月增29.7%](https://zhangyiming.cloud/news/th-export-forecast-1230.html)
+- [泰国FDA拟将dicofol（三氯杀螨醇）列为不得检出农药：果蔬检出限0.005mg/kg，预计2027年2月实施](https://zhangyiming.cloud/news/th-fda-dicofol-1230.html)
+- [泰国劳工部2027年改革：工资下限将上调，社保一日手术保障病种由24组扩至64组](https://zhangyiming.cloud/news/th-labour-reform-1230.html)
+- [马来西亚薪金下限2027年6月调至2000令吉：现行1700令吉，年营业额5000万以下暂豁免](https://zhangyiming.cloud/news/my-minimum-wage-2000-1230.html)
+- [印尼38省2027年工资下限出炉：雅加达6136941盾涨7.1%，巴厘省涨42.15%](https://zhangyiming.cloud/news/id-ump-2027-1230.html)
+- [泰国延长LDC国家免关税计划6年：2027年1月1日至2032年底，7535项商品继续零关税](https://zhangyiming.cloud/news/th-ldc-dfqf-1230.html)
+- [越南417/2026号法令2027年3月1日生效：电商订单100万盾以下免进口税，每人年度上限4800万盾](https://zhangyiming.cloud/news/vn-417-ecommerce-import-1230.html)
+- [越南六部法律2027年1月1日生效：中小企业首张企业登记证起免企税3年，计税门槛提到100亿盾](https://zhangyiming.cloud/news/vn-33-2026-tax-law-1230.html)
+- [越南增值税减2%到期：2027年1月1日起恢复10%，电信金融地产等原不在减免范围](https://zhangyiming.cloud/news/vn-vat-back-10-1230.html)
+- [泰国整车进口电动车消费税2027年1月1日起升至35%：纯电与增程同档，本地化含量分三级](https://zhangyiming.cloud/news/th-ev-excise-35pct-1230.html)
 - [越南68/2026号法令：年收入10亿盾以下经营户免两税，但2027年1月底前须报收入](https://zhangyiming.cloud/news/vn-68-household-income-declaration-1229.html)
 - [印尼SNI与NPB 2027年节点清单：建筑安全玻璃1月31日强制，新增NPB品类2月14日跟进](https://zhangyiming.cloud/news/id-sni-npb-2027-checklist-1229.html)
 - [泰国FDA医疗器械变更新规：三级改两级，2至4类自动批准事项扩至20项](https://zhangyiming.cloud/news/th-fda-device-change-auto-approve-1229.html)
@@ -777,4 +796,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-29
+最后更新：2026-12-31
