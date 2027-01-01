@@ -76,8 +76,14 @@
 
 ## 资讯文章
 
-- 共 715 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 721 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [马来西亚1月1日起严查舱单时限：到港与离港前24小时须报，短途航程4小时](https://zhangyiming.cloud/news/my-customs-manifest-24h-0101.html)
+- [菲律宾DTI把电商Trustmark自愿制延长至2027年底，网店可先拿信任标识](https://zhangyiming.cloud/news/ph-ecommerce-trustmark-0101.html)
+- [越南1月1日起上调区域工资下限约7%，一类区失业险缴费上限升至1.14亿盾](https://zhangyiming.cloud/news/vn-regional-wage-floor-399-0101.html)
+- [印尼1月毛棕榈油参考价降至每吨885.06美元，出口费同步回落到184.63美元](https://zhangyiming.cloud/news/id-cpo-reference-price-jan2027-0101.html)
+- [泰国内阁批准7%增值税再延一年至2027年9月30日：法定10%仍以临时下调方式执行](https://zhangyiming.cloud/news/th-vat-7pct-extension-0101.html)
+- [越南1月1日起对含糖饮料征8%特别消费税，啤酒烈酒同步提税、卷烟加固定税](https://zhangyiming.cloud/news/vn-sugary-drink-excise-0101.html)
 - [欧盟零毁林法规（EUDR）12月30日起适用大型泰企：泰国称约90%输欧橡胶符合标准](https://zhangyiming.cloud/news/th-eudr-rubber-1231.html)
 - [越南12月31日截止：电商卖家、直播与联盟营销账号须与VNeID实名绑定，银行业延至2027年6月30日](https://zhangyiming.cloud/news/vn-vneid-bind-deadline-1231.html)
 - [菲律宾SEC下调公开发行注册费：改为0.02%并设100万比索上限，2027年1月1日起三年](https://zhangyiming.cloud/news/ph-sec-fee-cap-1231.html)
@@ -796,4 +802,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2026-12-31
+最后更新：2027-01-01
