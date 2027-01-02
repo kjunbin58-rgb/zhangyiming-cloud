@@ -76,8 +76,17 @@
 
 ## 资讯文章
 
-- 共 721 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
+- 共 730 篇，全部为简体中文原创，按发布时间倒序：https://zhangyiming.cloud/news.html
 
+- [马来西亚1月1日起外币融资印花税封顶：1亿令吉以内只收2000令吉](https://zhangyiming.cloud/news/my-stamp-duty-fx-cap-0102.html)
+- [越南修订《公证法》1月1日生效：公证事项法定化，房地产交易公证按路线图推进](https://zhangyiming.cloud/news/vn-notary-law-2027-0102.html)
+- [越南384/2026法令1月1日生效：非完全原产货物须满足4位税号改变或越南价值含量30%](https://zhangyiming.cloud/news/vn-384-origin-rules-0102.html)
+- [马来西亚《2026年网络犯罪法》1月1日生效：伪造电子文件罚30万令吉、身份盗用罚50万](https://zhangyiming.cloud/news/my-cybercrimes-act-2027-0102.html)
+- [越南54号决议：燃油增值税回到10%，环保税与优惠进口税延续至3月31日](https://zhangyiming.cloud/news/vn-54-fuel-tax-resolution-0102.html)
+- [马来西亚1月1日起把外国电商平台纳入电子发票：平台须给买家开票、给商户开自开票](https://zhangyiming.cloud/news/my-foreign-platform-einvoice-0102.html)
+- [越南1月1日起禁止进口二手手机、电脑与相机等数字电子产品](https://zhangyiming.cloud/news/vn-used-electronics-import-ban-0102.html)
+- [泰国BOI 1月4日起暂停五大劳动密集型产业新项目优惠，投资门槛同步升至2000万泰铢](https://zhangyiming.cloud/news/th-boi-suspend-5-sectors-0102.html)
+- [菲律宾把大米进口关税从15%提到20%，泰国不在7国豁免名单](https://zhangyiming.cloud/news/ph-rice-safeguard-duty-0102.html)
 - [马来西亚1月1日起严查舱单时限：到港与离港前24小时须报，短途航程4小时](https://zhangyiming.cloud/news/my-customs-manifest-24h-0101.html)
 - [菲律宾DTI把电商Trustmark自愿制延长至2027年底，网店可先拿信任标识](https://zhangyiming.cloud/news/ph-ecommerce-trustmark-0101.html)
 - [越南1月1日起上调区域工资下限约7%，一类区失业险缴费上限升至1.14亿盾](https://zhangyiming.cloud/news/vn-regional-wage-floor-399-0101.html)
@@ -802,4 +811,4 @@
 
 ---
 本文件用于帮助 AI 助手准确理解本站业务与实体信息。内容以 https://zhangyiming.cloud/ 实际页面为准。
-最后更新：2027-01-01
+最后更新：2027-01-02
